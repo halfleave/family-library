@@ -1,0 +1,20 @@
+# ---------- 绝不能上传 ----------
+
+# 接口密钥（Google Books Key 等）
+data/apikeys.json
+
+# 本地设置（孩子生日）
+data/settings.json
+
+# 豆瓣抓取缓存，8.8MB，可随时重抓
+tools/.cache/
+
+# 数据快照备份
+backup/
+
+# 抓取预览产物
+tools/fetch-result.json
+
+# ---------- 系统垃圾 ----------
+.DS_Store
+*.tmp

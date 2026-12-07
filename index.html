@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>家庭书房</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-hall="children">
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">✦</span>
+        <h1 class="brand-title">家庭书房</h1>
+        <span class="hall-tag">儿童馆</span>
+        <button class="kid-chip" id="kidBadge" title="设置孩子生日" aria-label="设置孩子生日">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6"/></svg>
+          <span id="kidAgeText">3岁</span>
+        </button>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn ghost" id="lookupBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+          搜索添加
+        </button>
+        <button class="btn primary" id="addBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          添加图书
+        </button>
+        <div class="menu-wrap">
+          <button class="btn ghost" id="exportBtn" aria-haspopup="menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v10"/><path d="M8 10l4 4 4-4"/><path d="M5 19h14"/></svg>
+            导出
+          </button>
+          <div class="menu" id="exportMenu" role="menu" hidden>
+            <button type="button" role="menuitem" data-fmt="json">JSON 数据</button>
+            <button type="button" role="menuitem" data-fmt="md">Markdown 书单</button>
+          </div>
+        </div>
+        <button class="btn ghost icon-only" id="settingsBtn" aria-label="设置" title="设置">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="search" type="search" placeholder="搜索书名、作者、系列或标签" autocomplete="off">
+      </div>
+      <select id="categoryFilter" class="tb-select" aria-label="分类筛选"><option value="">全部分类</option></select>
+      <select id="ageFilter" class="tb-select" aria-label="年龄筛选">
+        <option value="">全部年龄</option>
+        <option value="0-3">3 岁以下</option>
+        <option value="3-4">3–4 岁</option>
+        <option value="4-6">4–6 岁</option>
+        <option value="6-9">6–9 岁</option>
+        <option value="9-12">9 岁以上</option>
+      </select>
+      <span class="count" id="count"></span>
+    </section>
+    <div class="filter-chips" id="filterChips" hidden></div>
+
+    <main class="list" id="list"></main>
+  </div>
+
+  <!-- 详情 / 编辑抽屉 -->
+  <div class="drawer-scrim" id="drawerScrim"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+
+    <div class="drawer-pane" id="paneView">
+      <header class="drawer-bar">
+        <div class="drawer-nav">
+          <button class="nav-arrow" id="dPrev" aria-label="上一本">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <span class="drawer-pos" id="dPos"></span>
+          <button class="nav-arrow" id="dNext" aria-label="下一本">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+        <button class="drawer-close" id="dClose" aria-label="关闭">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </header>
+
+      <div class="drawer-scroll" id="viewScroll">
+        <div class="d-hero">
+          <div class="d-cover" id="dCover"></div>
+          <div class="d-lead">
+            <h1 class="d-title" id="dTitle"></h1>
+            <div class="d-subtitle" id="dSubtitle" hidden></div>
+            <div class="d-creators" id="dCreators"></div>
+            <button class="d-series-link" id="dSeriesLink" hidden></button>
+          </div>
+        </div>
+
+        <div class="d-age" id="dAge" hidden>
+          <div class="d-age-head">
+            <span class="d-age-text" id="dAgeText"></span>
+            <span class="d-age-lv" id="dAgeLv"></span>
+          </div>
+          <div class="d-age-track">
+            <div class="d-age-span" id="dAgeSpan"></div>
+            <div class="d-age-kid" id="dAgeKid" hidden></div>
+          </div>
+          <div class="d-age-scale"><span>0</span><span>3</span><span>6</span><span>9</span><span>12</span></div>
+        </div>
+
+        <div class="d-score" id="dScore" hidden>
+          <div class="d-score-main">
+            <span class="d-score-num" id="dScoreNum"></span>
+            <span class="d-score-label">推荐阅读值</span>
+          </div>
+          <div class="d-score-parts" id="dScoreParts"></div>
+        </div>
+
+        <dl class="d-facts" id="dFacts"></dl>
+        <div class="d-tags" id="dTags"></div>
+
+        <section class="d-block" id="dSummaryBlock" hidden>
+          <h3>内容简介</h3>
+          <p class="d-note" id="dSummary"></p>
+        </section>
+
+        <section class="d-block" id="dNoteBlock" hidden>
+          <h3>备注</h3>
+          <p class="d-note" id="dNote"></p>
+        </section>
+
+        <section class="d-block" id="dSeriesBlock" hidden>
+          <h3 id="dSeriesTitle">同系列</h3>
+          <div class="d-series-list" id="dSeriesList"></div>
+        </section>
+      </div>
+
+      <footer class="drawer-foot">
+        <button class="btn text-danger" id="dDelete">删除</button>
+        <button class="btn ghost" id="dFix">修正信息</button>
+        <button class="btn primary" id="dEdit">编辑</button>
+      </footer>
+    </div>
+
+    <div class="drawer-pane" id="paneForm" hidden>
+      <header class="drawer-bar center">
+        <button class="drawer-back" id="formBack">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          返回
+        </button>
+        <h2 class="drawer-bar-title" id="formTitle">编辑图书</h2>
+        <span class="drawer-bar-pad"></span>
+      </header>
+
+      <div class="drawer-scroll" id="formScroll">
+        <form id="bookForm">
+          <input type="hidden" id="fId">
+          <div class="form-grid">
+            <div class="field full">
+              <label for="fTitle">书名</label>
+              <input id="fTitle" required maxlength="120" autocomplete="off">
+            </div>
+            <div class="field full">
+              <label for="fSubtitle">副标题</label>
+              <input id="fSubtitle" maxlength="120" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="fAuthors">著者</label>
+              <input id="fAuthors" maxlength="200" autocomplete="off" placeholder="多人用顿号分隔">
+            </div>
+            <div class="field">
+              <label for="fIllustrators">绘者</label>
+              <input id="fIllustrators" maxlength="200" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="fTranslators">译者</label>
+              <input id="fTranslators" maxlength="200" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="fEditors">编者</label>
+              <input id="fEditors" maxlength="200" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="fPublisher">出版社</label>
+              <input id="fPublisher" maxlength="80" autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="fYear">出版年</label>
+              <input id="fYear" maxlength="12" autocomplete="off" placeholder="2019">
+            </div>
+            <div class="field">
+              <label for="fIsbn">ISBN</label>
+              <input id="fIsbn" maxlength="20" autocomplete="off" placeholder="9787…">
+            </div>
+            <div class="field">
+              <label for="fSeries">系列</label>
+              <input id="fSeries" list="seriesOptions" maxlength="80" autocomplete="off">
+              <datalist id="seriesOptions"></datalist>
+            </div>
+            <div class="field">
+              <label for="fCategory">分类</label>
+              <input id="fCategory" list="categoryOptions" maxlength="40" autocomplete="off">
+              <datalist id="categoryOptions"></datalist>
+            </div>
+            <div class="field">
+              <label for="fOriginalTitle">原书名</label>
+              <input id="fOriginalTitle" maxlength="120" autocomplete="off">
+            </div>
+            <div class="field full" id="ageField">
+              <label for="fAge">适读年龄</label>
+              <input id="fAge" maxlength="20" autocomplete="off" placeholder="如 3–6 岁">
+            </div>
+            <div class="field full" id="tagsField">
+              <label for="fTags">标签</label>
+              <input id="fTags" maxlength="200" autocomplete="off" placeholder="顿号分隔">
+            </div>
+            <div class="field full">
+              <label for="fCover">封面链接</label>
+              <input id="fCover" type="url" autocomplete="off" placeholder="留空则自动生成">
+            </div>
+            <div class="field full">
+              <label for="fSummary">内容简介</label>
+              <textarea id="fSummary" rows="4" maxlength="2000"></textarea>
+            </div>
+            <div class="field full">
+              <label for="fNote">备注</label>
+              <textarea id="fNote" rows="3" maxlength="500"></textarea>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <footer class="drawer-foot">
+        <button class="btn ghost" id="formCancel">取消</button>
+        <button class="btn primary" id="formSave" form="bookForm" type="submit">保存</button>
+      </footer>
+    </div>
+
+    <div class="drawer-pane" id="paneFix" hidden>
+      <header class="drawer-bar center">
+        <button class="drawer-back" id="fixBack">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+          返回
+        </button>
+        <h2 class="drawer-bar-title">修正信息</h2>
+        <span class="drawer-bar-pad"></span>
+      </header>
+
+      <div class="drawer-scroll">
+        <div class="fix-bar">
+          <input id="fixInput" type="search" autocomplete="off" placeholder="书名，或书背面 ISBN">
+          <button class="btn primary" id="fixGo">搜索</button>
+        </div>
+        <div class="lookup-note" id="fixNote" hidden></div>
+        <div class="lookup-results" id="fixResults"></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="overlay" id="settingsOverlay" hidden>
+    <div class="modal settings-modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <button class="close-btn" data-close aria-label="关闭">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="settingsTitle">设置</h2>
+      <div class="field">
+        <label for="skBirthday">孩子生日</label>
+        <input id="skBirthday" type="date">
+      </div>
+      <div class="field">
+        <label for="skGoogle">Google Books API key</label>
+        <input id="skGoogle" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label for="skShowapi">中文书库 appKey（易源 ShowAPI）</label>
+        <input id="skShowapi" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" data-close>取消</button>
+        <button type="button" class="btn primary" id="saveKeys">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="lookupOverlay" hidden>
+    <div class="modal lookup-modal" role="dialog" aria-modal="true" aria-labelledby="lookupTitle">
+      <button class="close-btn" data-close aria-label="关闭">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="lookupTitle">搜索添加</h2>
+      <div class="lookup-bar">
+        <input id="lookupInput" type="search" placeholder="书名，或书背面 ISBN" autocomplete="off">
+        <button class="btn primary" id="lookupGo">搜索</button>
+      </div>
+      <div class="lookup-note" id="lookupNote" hidden></div>
+      <div class="lookup-results" id="lookupResults"></div>
+    </div>
+  </div>
+
+  <div class="overlay" id="confirmOverlay" hidden>
+    <div class="modal confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+      <h2 id="confirmTitle">删除这本书？</h2>
+      <p id="confirmText"></p>
+      <div class="modal-actions">
+        <button class="btn ghost" data-close>取消</button>
+        <button class="btn danger" id="confirmDelete">删除</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5350 @@
+[
+  {
+    "id": "c001",
+    "title": "亲爱的笨笨猪·一朵五彩的云",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "分享"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c002",
+    "title": "亲爱的笨笨猪·生日晚会",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "善良"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c003",
+    "title": "亲爱的笨笨猪·笨笨猪不笨",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "诚实"
+    ],
+    "note": "",
+    "cover": "covers/c003.jpg",
+    "isbn": "9787559700780",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c004",
+    "title": "亲爱的笨笨猪·最美",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "微笑"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c005",
+    "title": "亲爱的笨笨猪·你好，小灰狼",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "天真"
+    ],
+    "note": "",
+    "cover": "covers/c005.jpg",
+    "isbn": "9787559708168",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c006",
+    "title": "亲爱的笨笨猪·神秘的新年礼物",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "守信"
+    ],
+    "note": "",
+    "cover": "covers/c006.jpg",
+    "isbn": "9787559708236",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c007",
+    "title": "亲爱的笨笨猪·会跳舞的尾巴",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "自信"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c008",
+    "title": "亲爱的笨笨猪·\"木头人\"游戏",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "朋友"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c009",
+    "title": "亲爱的笨笨猪·狐狸一家",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "厚道"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c010",
+    "title": "亲爱的笨笨猪·换了脑袋的老鼠",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "读书"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c011",
+    "title": "亲爱的笨笨猪·找呀找呀找朋友",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "常识"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c012",
+    "title": "亲爱的笨笨猪·春天的野餐会",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "宽容"
+    ],
+    "note": "",
+    "cover": "covers/c012.jpg",
+    "isbn": "9787535363039",
+    "year": "2011",
+    "originalTitle": "",
+    "summary": "《杨红樱画本•好性格系列:春天的野餐会》是湖北少年儿童出版社与著名儿童文学作家杨红樱共同打造的第一套本土原创幼儿故事图画书，也是诠释杨红樱关于幼儿性格养成与成长的关系等全新的幼儿教育思想与理念的幼儿童话系列，还是杨红樱首次为幼儿家长及幼教工作者介绍怎样给孩子讲故事和怎样阅读图画书的形象生动的教材。《杨红樱画本•好性格系列:春天的野餐会》为该系列丛书之一，讲述了笨笨猪、猫咪咪等在“野餐会”所发生的一系列故事。打开杨红樱送来的心灵成长礼物，走进那个充满欢笑与友爱的“欢乐村庄”！",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c013",
+    "title": "亲爱的笨笨猪·鸡妈妈孵鸭蛋",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "智慧"
+    ],
+    "note": "",
+    "cover": "covers/c013.jpg",
+    "isbn": "9787535363046",
+    "year": "2011",
+    "originalTitle": "",
+    "summary": "鸡妈妈孵鸭蛋-杨红樱画本，ISBN：9787535363046，作者：杨红樱",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c014",
+    "title": "亲爱的笨笨猪·七个小淘气",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "兴趣"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c015",
+    "title": "亲爱的笨笨猪·老仙树",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "专注"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c016",
+    "title": "亲爱的笨笨猪·小骡子是谁的孩子",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "好奇"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c017",
+    "title": "亲爱的笨笨猪·巧克力饼屋",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "信任"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c018",
+    "title": "亲爱的笨笨猪·装在罐子里的歌声",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "乐观"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c019",
+    "title": "亲爱的笨笨猪·红灯笼亮起来",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "感恩"
+    ],
+    "note": "",
+    "cover": "covers/c019.jpg",
+    "isbn": "9787559708199",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c020",
+    "title": "亲爱的笨笨猪·请到欢乐村庄来",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "亲爱的笨笨猪系列图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "笨笨猪",
+      "真诚"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 335,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c021",
+    "title": "熊猫日记·夏天的故事·妈妈，我爱您",
+    "subtitle": "",
+    "authors": [
+      "杨红樱"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "安徽少年儿童出版社",
+    "series": "熊猫日记·启蒙图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "熊猫日记",
+      "亲情"
+    ],
+    "note": "",
+    "cover": "covers/c021.jpg",
+    "isbn": "9787539796536",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c022",
+    "title": "图话故事·外婆的花园草莓酱",
+    "subtitle": "",
+    "authors": [
+      "刁媛媛"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "天津人民美术出版社",
+    "series": "365 夜童话屋·图话故事",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "图话故事",
+      "童话"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787530558270",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c023",
+    "title": "图话故事·老狼的兜兜里有糖",
+    "subtitle": "",
+    "authors": [
+      "刁媛媛"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "天津人民美术出版社",
+    "series": "365 夜童话屋·图话故事",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "图话故事",
+      "童话"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787530558201",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c024",
+    "title": "图话故事·大森林里的丢丢图",
+    "subtitle": "",
+    "authors": [
+      "刁媛媛"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "天津人民美术出版社",
+    "series": "365 夜童话屋·图话故事",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "图话故事",
+      "童话"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c025",
+    "title": "图话故事·羞羞，小狗随地尿尿呢",
+    "subtitle": "",
+    "authors": [
+      "刁媛媛"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "天津人民美术出版社",
+    "series": "365 夜童话屋·图话故事",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "图话故事",
+      "童话"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787530558263",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c026",
+    "title": "聪明孩子的十万个为什么·人体与生活",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "雪玲"
+    ],
+    "publisher": "安徽美术出版社",
+    "series": "聪明孩子的十万个为什么",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "十万个为什么",
+      "人体"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c027",
+    "title": "聪明孩子的十万个为什么·鸟类与昆虫",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "雪玲"
+    ],
+    "publisher": "安徽美术出版社",
+    "series": "聪明孩子的十万个为什么",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "十万个为什么",
+      "动物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c028",
+    "title": "聪明孩子的十万个为什么·奇妙的宇宙",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "雪玲"
+    ],
+    "publisher": "安徽美术出版社",
+    "series": "聪明孩子的十万个为什么",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "十万个为什么",
+      "宇宙"
+    ],
+    "note": "",
+    "cover": "covers/c028.jpg",
+    "isbn": "9787107266027",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c029",
+    "title": "聪明孩子的十万个为什么·哺乳动物",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "雪玲"
+    ],
+    "publisher": "安徽美术出版社",
+    "series": "聪明孩子的十万个为什么",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "十万个为什么",
+      "动物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c030",
+    "title": "聪明孩子的十万个为什么·有趣的植物",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "雪玲"
+    ],
+    "publisher": "安徽美术出版社",
+    "series": "聪明孩子的十万个为什么",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "十万个为什么",
+      "植物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c031",
+    "title": "聪明孩子的十万个为什么·神秘的海洋",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "雪玲"
+    ],
+    "publisher": "安徽美术出版社",
+    "series": "聪明孩子的十万个为什么",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "十万个为什么",
+      "海洋"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c032",
+    "title": "你好，安东医生",
+    "subtitle": "",
+    "authors": [
+      "[日] 西村敏雄"
+    ],
+    "illustrators": [],
+    "translators": [
+      "袁秀敏"
+    ],
+    "editors": [],
+    "publisher": "江西少年儿童出版社",
+    "series": "你好，安东医生",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "安东医生",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.6,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c033",
+    "title": "你好，安东医生·出诊记",
+    "subtitle": "",
+    "authors": [
+      "[日] 西村敏雄"
+    ],
+    "illustrators": [
+      "[日] 西村敏雄"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "江西少年儿童出版社",
+    "series": "你好，安东医生",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "安东医生",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.6,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "title": "猜猜我有多爱你",
+    "subtitle": "",
+    "authors": [
+      "[英] 山姆·麦克布雷尼"
+    ],
+    "illustrators": [
+      "[英] 安妮塔·婕朗"
+    ],
+    "translators": [
+      "梅子涵"
+    ],
+    "editors": [],
+    "publisher": "明天出版社",
+    "year": "",
+    "isbn": "",
+    "series": "猜猜我有多爱你",
+    "category": "故事绘本",
+    "originalTitle": "",
+    "cover": "",
+    "summary": "",
+    "note": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "tags": [
+      "亲情",
+      "经典"
+    ],
+    "id": "c034",
+    "rating": 9.4,
+    "ratingCount": 17719,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c035",
+    "title": "换妈妈",
+    "subtitle": "",
+    "authors": [
+      "白冰"
+    ],
+    "illustrators": [
+      "江显英"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "中国少年儿童出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "亲情",
+      "想象"
+    ],
+    "note": "",
+    "cover": "covers/c035.jpg",
+    "isbn": "9787514822137",
+    "year": "2015",
+    "originalTitle": "",
+    "summary": "小老鼠惹妈妈生气了，妈妈非常生气，大声的说了他。小老鼠好伤心：“我要换个妈妈！”小老鼠一路上遇到了很多动物妈妈：刺猬、袋鼠、大象……哪一个才是适合它的妈妈呢？温柔的白兔妈妈让小老鼠觉得很温暖，小老鼠最终认兔子当妈妈了吗？当小老鼠遇到危险的时候，是谁来救他了。 这是一个在寻找中发现母爱的感人故事。递进式的结构，带有音乐性的语言，“画中有画”的配图，本书正从独特的角度诠释无法替代的母爱。",
+    "rating": 6.6,
+    "ratingCount": 88,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c036",
+    "title": "青蛙镜子",
+    "subtitle": "",
+    "authors": [
+      "[韩] 黄智模"
+    ],
+    "illustrators": [],
+    "translators": [
+      "沈弘智"
+    ],
+    "editors": [],
+    "publisher": "青岛出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "自我认知",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "covers/c036.jpg",
+    "isbn": "9787555222712",
+    "year": "2015",
+    "originalTitle": "",
+    "summary": "淘淘是一个你不让他做什么就偏做什么的调皮男孩。但是有一天，淘淘房间里的镜子突然一闪照出了一只青蛙的样子，甚至镜子里的青蛙还和淘淘说话了。于是淘淘变成了青蛙，而青蛙变成了淘淘。淘淘在没有人唠叨他的青蛙世界里过得如何呢？",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c037",
+    "title": "小甲虫的旅行",
+    "subtitle": "",
+    "authors": [
+      "[德] 安娜·玛尔"
+    ],
+    "illustrators": [
+      "[德] 安缇耶·达姆"
+    ],
+    "translators": [
+      "刘海颖"
+    ],
+    "editors": [],
+    "publisher": "北京科学技术出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "自然",
+      "旅行"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c038",
+    "title": "语言表达·启蒙课·名词",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "蓝灯童画"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "四川教育出版社",
+    "series": "语言表达·启蒙课",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "语言识字",
+    "tags": [
+      "语言表达",
+      "启蒙"
+    ],
+    "note": "橙色分册",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c039",
+    "title": "语言表达·启蒙课·形容词",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "蓝灯童画"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "四川教育出版社",
+    "series": "语言表达·启蒙课",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "语言识字",
+    "tags": [
+      "语言表达",
+      "启蒙"
+    ],
+    "note": "红色分册",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c040",
+    "title": "语言表达·启蒙课·修辞",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "蓝灯童画"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "四川教育出版社",
+    "series": "语言表达·启蒙课",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "语言识字",
+    "tags": [
+      "语言表达",
+      "启蒙"
+    ],
+    "note": "蓝色分册",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c041",
+    "title": "语言表达·启蒙课·动词",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "蓝灯童画"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "四川教育出版社",
+    "series": "语言表达·启蒙课",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "语言识字",
+    "tags": [
+      "语言表达",
+      "启蒙"
+    ],
+    "note": "紫色分册",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c042",
+    "title": "语言表达·启蒙课·数量词",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "蓝灯童画"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "四川教育出版社",
+    "series": "语言表达·启蒙课",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "语言识字",
+    "tags": [
+      "语言表达",
+      "启蒙"
+    ],
+    "note": "品红分册",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c043",
+    "title": "语言表达·启蒙课·反义词",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "蓝灯童画"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "四川教育出版社",
+    "series": "语言表达·启蒙课",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "语言识字",
+    "tags": [
+      "语言表达",
+      "启蒙"
+    ],
+    "note": "棕色分册",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c044",
+    "title": "我有友情要出租",
+    "subtitle": "",
+    "authors": [
+      "方素珍"
+    ],
+    "illustrators": [
+      "郝洛玟"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "新疆青少年出版社",
+    "series": "方素珍作品·珍藏版",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "友情",
+      "经典"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c045",
+    "title": "去旅行啦·海陆空交通工具大比拼",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "孙静"
+    ],
+    "publisher": "长江出版社",
+    "series": "小牛顿问号探寻",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "科普百科",
+    "tags": [
+      "小牛顿",
+      "交通工具"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c046",
+    "title": "神奇的旅行·柳树是如何把种子传播出去的",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "孙静"
+    ],
+    "publisher": "长江出版社",
+    "series": "小牛顿问号探寻",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "科普百科",
+    "tags": [
+      "小牛顿",
+      "植物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c047",
+    "title": "妈妈，我真的很生气",
+    "subtitle": "",
+    "authors": [
+      "[美] 吉娜·迪塔-杜蒙特"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "生气"
+    ],
+    "note": "Joshua's Smiley Faces",
+    "cover": "covers/c047.jpg",
+    "isbn": "9787122195104",
+    "year": "2014",
+    "originalTitle": "Joshua's Smiley Faces",
+    "summary": "乔希生气时，他会扔玩具、破坏玩具，甚至打他的小弟弟。妈妈说，乔希应该学会用更好的方式来表达他愤怒的情绪。通过一张笑脸图，乔希开始用语言表达他的情绪，与他人相处融洽，他的脸上也出现了更多的笑容。 《儿童情绪管理与性格培养绘本·妈妈，我真的很生气：学会控制愤怒的情绪》为父母提供了一个简单有效的方法，帮助他们的孩子学会表达愤怒、受挫和其它难以处理的情绪。",
+    "rating": 8.4,
+    "ratingCount": 214,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c048",
+    "title": "输不起的莎莉",
+    "subtitle": "",
+    "authors": [
+      "[美] 弗兰克·J·西洛格"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "输赢"
+    ],
+    "note": "",
+    "cover": "covers/c048.jpg",
+    "isbn": "9787122188069",
+    "year": "2014",
+    "originalTitle": "",
+    "summary": "莎莉任何事都喜欢是第一！在学校排队要第一，课间要第一个冲出教室。她甚至要第一个吃完奶酪通心粉！不幸的是，莎莉讨厌输，而这些让她性子火爆还伤了感情。她的同学在学校甚至给她起了“输不起的莎莉”的外号。在老师和妈妈的帮助下，莎莉学会了体育精神的规则。她可以学会对自己说“玩得开心就是赢！”教导孩子具有“体育精神”并学会如何与他人合作是非常重要的事。“体育精神”不是与生俱来的。孩子们从小就需要学习如何分享、遵守规则、控制情绪、努力，学习无论输赢都互相尊重、体贴、宽容。当孩子们学着对待失利，我们可以鼓励他们更加努力，改变或者重新评估目标，在逆境中坚持不懈。",
+    "rating": 8.6,
+    "ratingCount": 94,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c049",
+    "title": "不再害怕和妈妈分开",
+    "subtitle": "",
+    "authors": [
+      "[美] 莫琳·R·亨特"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "分离焦虑"
+    ],
+    "note": "When Fuzzy Was Afraid of Losing His Mother",
+    "cover": "covers/c049.jpg",
+    "isbn": "9787122128867",
+    "year": "2012",
+    "originalTitle": "When Fuzzy Was Afraid of Losing His Mother",
+    "summary": "《心灵成长儿童绘本:不再害怕和妈妈分开》内容简介：小羊富丝是一个帮助儿童应对恐惧的图书系列，包括对失败的恐惧、害羞、分离焦虑、害怕与他人不同，以及害怕噪声。作者和插画师是一个母女团队，她们在心理学、儿童发展以及教育方面有丰富的专业经验。 《心灵成长儿童绘本:不再害怕和妈妈分开》是这个系列的第—本。",
+    "rating": 8.2,
+    "ratingCount": 27,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c050",
+    "title": "无敌大力掌",
+    "subtitle": "",
+    "authors": [
+      "[美] 亚当·鲁曼"
+    ],
+    "illustrators": [
+      "[美] 丹尼尔·萨尔米利"
+    ],
+    "translators": [
+      "周钧"
+    ],
+    "editors": [],
+    "publisher": "青岛出版社",
+    "series": "互动式赋能绘本",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "自信"
+    ],
+    "note": "",
+    "cover": "covers/c050.jpg",
+    "isbn": "9787555290445",
+    "year": "2020",
+    "originalTitle": "",
+    "summary": "一本充满幽默感的互动绘本，通过High Five击掌庆贺这样一个简单的动作，鼓励孩子们相信自己。小读者跟随文中的“教练”跟不同的对手进行大力掌比赛，打败一个个看似不可能的对手，赢得奖杯。故事内容跌宕起伏，充满幽默感，在轻松的游戏互动中对孩子进行赏识教育，让孩子明白相信自己，一切皆有可能。",
+    "rating": 9.5,
+    "ratingCount": 12,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c051",
+    "title": "烦恼的小花鹿·预防性侵犯",
+    "subtitle": "",
+    "authors": [
+      "张冬梅"
+    ],
+    "illustrators": [
+      "一木棉绘画工坊"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "江西高校出版社",
+    "series": "沃野图书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "安全教育",
+    "tags": [
+      "性教育",
+      "防侵犯"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c052",
+    "title": "我也想有个小宝宝",
+    "subtitle": "",
+    "authors": [
+      "朱惠芳"
+    ],
+    "illustrators": [
+      "莫愁"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "江西高校出版社",
+    "series": "沃野图书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "生命教育",
+    "tags": [
+      "生命",
+      "二胎"
+    ],
+    "note": "",
+    "cover": "covers/c052.jpg",
+    "isbn": "9787549338573",
+    "year": "2015",
+    "originalTitle": "",
+    "summary": "朵拉今年的生日愿望是希望有个小宝宝。 但妈妈说，想要一个真的宝宝可不是一件容易的事！ 怎样才能有宝宝呢？ 宝宝是从哪里来的呢？ ……",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c053",
+    "title": "不怕被嘲笑",
+    "subtitle": "",
+    "authors": [
+      "[美] 亚当·鲁曼"
+    ],
+    "illustrators": [
+      "[美] 丹尼尔·萨尔米利"
+    ],
+    "translators": [
+      "周钧"
+    ],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "嘲笑"
+    ],
+    "note": "Mokey the Monkey: Gets Over Being Teased，中英对照",
+    "cover": "covers/c053.jpg",
+    "isbn": "9787122181800",
+    "year": "2013",
+    "originalTitle": "Mokey the Monkey: Gets Over Being Teased",
+    "summary": "孩子们在成长过程中难免受到别人的嘲笑。不管是偶尔被自己的哥哥姐姐取笑，还是长时间、经常性地受到周围孩子的嘲弄，被嘲笑的经历多种多样。幸运的是，孩提时代受到的嘲笑大多并没有恶意，只要教会孩子们怎么处理，他们很快就不再被嘲笑了。 即便如此，尽管以成年人的眼光来看受点儿嘲笑似乎并没什么大不了，但对孩子们来说，却是一件非常苦恼的事情。孩子被嘲笑的事情很常见，因此有时成年人会低估它造成的影响，或者并没有意识到这会给孩子带来多大的心理伤害。甚至连孩子自己都小看了它的影响，不愿把自己被嘲笑的事情告诉父母和老师，有的还会用笑脸来掩盖内心的伤痛。 不管是否表露出来，孩子们在受到嘲笑时通常会产生一系列的情绪，包括困惑、愤怒、自责、悲伤、尴尬、失控等等。他们心理所受的伤害程度取决于受到嘲笑的次数、受伤害的程度、是否触及自身确实存在的缺陷（比如身高、体重、学习障碍等）、父母...(展开全部)",
+    "rating": 9.1,
+    "ratingCount": 62,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c054",
+    "title": "不要告状，除非是大事！",
+    "subtitle": "",
+    "authors": [
+      "[美] 珍妮·弗朗兹·兰塞姆"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "告状"
+    ],
+    "note": "Don't Squeal Unless It's a Big Deal",
+    "cover": "covers/c054.jpg",
+    "isbn": "9787122140944",
+    "year": "2012",
+    "originalTitle": "Don't Squeal Unless It's a Big Deal",
+    "summary": "《儿童情绪管理与性格培养绘本(第4辑)(成长进行时)•不要告状,除非是大事:一个告状的故事》内容简介：麦太太的班里有19名学生，19个爱告状的小家伙。告状现象在幼儿的现实生活中很普遍，他们常常会感到，如果没有大人帮忙，有些问题自己就是处理不好。这个为低年级学生写的故事温暖而幽默，提供了简单易行的指导，这样儿童就会懂得什么时候该自行解决问题，什么时候该去找大人。本书还附有给老师和家长的建议。 告状现象在幼儿的现实生活中很普遍，他们常常会感到，如果没有大人帮忙，有些问题自己就是处理不好。《儿童情绪管理与性格培养绘本(第4辑)(成长进行时)•不要告状,除非是大事:一个告状的故事》告诉孩子，什么是需要告诉家长的大事，什么是自己能够解决的不事。“给老师和家长建议”中解释了为什么孩子喜欢告状，以及如何帮助他们自己解决处理。",
+    "rating": 8.6,
+    "ratingCount": 78,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c055",
+    "title": "不是每个抱抱都美好·遭遇性侵犯怎么办",
+    "subtitle": "",
+    "authors": [
+      "朱惠芳"
+    ],
+    "illustrators": [
+      "木棉绘画工坊"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "江西高校出版社",
+    "series": "沃野图书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "安全教育",
+    "tags": [
+      "性教育",
+      "防侵犯"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c056",
+    "title": "我要更勇敢·克服害羞的故事",
+    "subtitle": "",
+    "authors": [
+      "[美] 芭芭拉·C·蒂尔曼"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "害羞"
+    ],
+    "note": "I Don't Know Why... I Guess I'm Shy",
+    "cover": "covers/c056.jpg",
+    "isbn": "9787122272034",
+    "year": "",
+    "originalTitle": "I Don't Know Why... I Guess I'm Shy",
+    "summary": "&#34; 萨米·山姆森害羞，他不敢和慈祥的米勒先生说话，尽管他们曾经是一起看鸟的朋友；他不敢和卖冰淇淋的丹尼尔先生说话，尽管他很友好。但是有一天，当萨米最喜欢的狗斯巴克跑丢了，萨米忘记了他所有的害羞，他想的一切就是找到他丢失的小狗。很快，他能够和每个人说话了。 萨米的故事告诉孩子：害羞不一定会影响一个人交朋友、获得快乐。在成长过程中，许多孩子都会有一两个阶段比较害羞：害怕见陌生人、害怕去陌生的地方。不论你的孩子是在经历一个短暂的痛苦阶段，还是在更严重的恐惧感中挣扎，这本书都能够有所帮助。这个有趣的、鼓舞人心的故事让我们看到，很多害羞源于对想像出来的问题的恐惧。故事的后面有一个专门为家长所写的部分，解释害羞现象，并提供了一系列实用的技巧，帮助培养孩子社会交往的能力和自信，顺利度过这个不舒服的，却是正常的发展阶段。&#34;",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c057",
+    "title": "不再害怕尝试",
+    "subtitle": "",
+    "authors": [
+      "[美] 詹妮弗·卡纳"
+    ],
+    "illustrators": [],
+    "translators": [
+      "孙燕"
+    ],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "尝试"
+    ],
+    "note": "When Lizzy Was Afraid of Trying New Things",
+    "cover": "covers/c057.jpg",
+    "isbn": "9787122128881",
+    "year": "2012",
+    "originalTitle": "When Lizzy Was Afraid of Trying New Things",
+    "summary": "《心灵成长儿童绘本:不再害怕尝试》内容简介：小羊富丝是一个帮助儿童应对恐惧的图书系列，包括对失败的恐惧、害羞、分离焦虑、害怕与他人不同，以及害怕噪声。作者和插画师是一个母女团队，她们在心理学、儿童发展以及教育方面有丰富的专业经验。 《心灵成长儿童绘本:不再害怕尝试》是这个系列的第二本。",
+    "rating": 8.7,
+    "ratingCount": 27,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c058",
+    "title": "我要更自信·鼓励孩子，踏上成功路",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "刘艳"
+    ],
+    "publisher": "化学工业出版社",
+    "series": "勇气和信心培养图画书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "自信"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c059",
+    "title": "战胜自己心中的胆怯·黑夜里的恐惧",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "刘艳"
+    ],
+    "publisher": "化学工业出版社",
+    "series": "勇气和信心培养图画书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "胆怯"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c060",
+    "title": "妈妈的批评·勇于接受批评，改正错误",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "刘艳"
+    ],
+    "publisher": "化学工业出版社",
+    "series": "勇气和信心培养图画书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "批评"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c061",
+    "title": "兔子和蜗牛",
+    "subtitle": "",
+    "authors": [
+      "李东华"
+    ],
+    "illustrators": [
+      "邹晓萍"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "青岛出版社",
+    "series": "",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "友情",
+      "想象"
+    ],
+    "note": "",
+    "cover": "covers/c061.jpg",
+    "isbn": "9787555283904",
+    "year": "2019",
+    "originalTitle": "",
+    "summary": "《兔子和蜗牛》是一本具有淡淡哲思气质的原创图画书，讲述了旅行家兔子和植物学家蜗牛对生活的不同选择，一快一慢相映成趣，跑得快的兔子可以拥有世界的宽度，但慢吞吞的蜗牛也可以拥有世界的深度。兔子拥有远方，但蜗牛在一株近在咫尺的牵牛花上也可以倾注一生。他们不仅在自己擅长的领域收获了成功的喜悦，而且能够欣赏到与自己全然不同的人生趣味。短小的故事蕴含了人生哲理，童趣的表达让故事越发耐人寻味。这本图画书打通了儿童与成人的阅读界限，适合亲子共读，孩子可以看到一个充满趣味的动物故事，成年人则可以读出更多的人生况味。",
+    "rating": 8.9,
+    "ratingCount": 22,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c062",
+    "title": "睡睡镇",
+    "subtitle": "",
+    "authors": [
+      "亚东"
+    ],
+    "illustrators": [
+      "麦克小奎"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "中信出版集团",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "想象",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "covers/c062.jpg",
+    "isbn": "9787508692227",
+    "year": "2018",
+    "originalTitle": "",
+    "summary": "有个小镇，名叫睡睡镇。在睡睡镇上，居民们都喜欢睡觉。小家伙们睡熟以后千姿百态，形象憨态可掬。一觉醒来……哇！怎么变成了这个样子！小蝌蚪变成了青蛙，毛毛虫变成了蝴蝶，鸡蛋变成了小鸡，西瓜花变成了大西瓜，瓜子变成了向日葵，连蛆宝宝也变成了嗡嗡飞的苍蝇……",
+    "rating": 7.4,
+    "ratingCount": 88,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c063",
+    "title": "小威向前冲·一个小精子的神奇大冒险",
+    "subtitle": "",
+    "authors": [
+      "[英] 尼古拉斯·艾伦"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "",
+    "ageText": "5–8 岁",
+    "ageMin": 5,
+    "ageMax": 8,
+    "category": "生命教育",
+    "tags": [
+      "性教育",
+      "生命"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c064",
+    "title": "是谁嗯嗯在我的头上",
+    "subtitle": "",
+    "authors": [
+      "[德] 维尔纳·霍尔茨瓦特"
+    ],
+    "illustrators": [
+      "[德] 沃尔夫·埃布鲁赫"
+    ],
+    "translators": [
+      "方素珍"
+    ],
+    "editors": [],
+    "publisher": "河北教育出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "科普百科",
+    "tags": [
+      "动物",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "covers/c064.jpg",
+    "isbn": "9787543464629",
+    "year": "2008",
+    "originalTitle": "Vom Kleinen Maulwurf, Der Wissen Wollte, Wer Ihm Auf Den Kopf Gemacht Hat",
+    "summary": "“嗯嗯”到底有什么学问呢？故事透过一只倒霉的小鼹鼠，寻找到底是哪个坏蛋“嗯嗯”在他头上的过程，轻松愉快地让我们了解：原来每一种动物的排泄物形状都不同，什么样的动物就“大”什么样的“便”，我们也从《是谁嗯嗯在我的头上》中得到更深一层的认识。 而最后小鼹鼠到底能不能找到那个“嗯嗯”在他头上的坏蛋呢？专吃大便的苍蝇可是破案的关键喔！这是一本兼具趣味性和知识性的好书，在书末还附上一篇“动物的吃喝拉撒”的文章，说明了动物的食物、消化与排泄的关系，让小朋友在哈哈大笑之余，也得到生物学相关的常识。",
+    "rating": 8.7,
+    "ratingCount": 5035,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c065",
+    "title": "故乡的元宵",
+    "subtitle": "",
+    "authors": [
+      "汪曾祺"
+    ],
+    "illustrators": [
+      "乌猫"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "人民文学出版社",
+    "series": "我们的节日",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "文化传统",
+    "tags": [
+      "传统文化",
+      "节日"
+    ],
+    "note": "",
+    "cover": "covers/c065.jpg",
+    "isbn": "9787020170630",
+    "year": "2021",
+    "originalTitle": "",
+    "summary": "1. 汪曾祺朴实自然的散文名作，滋养孩子心灵的温暖节日绘本。 2. 新锐画家倾情绘制中国风插画。 3. 随书附赠节日明信片。 4.首套文学大家笔下的节日绘本，感受中国传统节俗之美。 本书是汪曾祺散文名作《故乡的元宵》首部绘本版。 汪曾祺被称为“中国最后一位士大夫”，武侠宗师金庸说他是“满口噙香中国味的作家”。 汪曾祺笔下的元宵节，也是最有中国味的。虽然他觉得故乡的元宵并不热闹，却有很多有趣的人和事儿： 有乡下的汉子送麒麟；街上有掷骰子“赶老羊”的赌钱的摊子；草巷口有个吹糖人的；北市口有捏面人；到天地坛看人拉“天翁子”；到泰山庙看老妈妈烧香……“不过元宵要等到晚上，上了灯，才算。”各屋里的灯都点了起来；上街去看走马灯；孩子都有自己的灯。街上看围屏，放花…… “我们的节日”是首套大家笔下的节日绘本，邀请国内画风独特的新锐插画师精心绘制了100多幅插画，让...(展开全部)",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c066",
+    "title": "不怕被嘲笑·不要因嘲笑而自卑",
+    "subtitle": "",
+    "authors": [
+      "梁熙曼 绘画"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "刘艳梅"
+    ],
+    "publisher": "化学工业出版社",
+    "series": "勇气和信心培养图画书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "嘲笑"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c067",
+    "title": "神奇校车·经受暴风雨",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "天气"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c068",
+    "title": "神奇校车·在蝙蝠洞",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "动物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c069",
+    "title": "神奇校车·与恐龙一起飞翔",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "恐龙"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c070",
+    "title": "神奇校车·丢失的牙齿",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "人体"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c071",
+    "title": "神奇校车·回收利用",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "环保"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c072",
+    "title": "神奇校车·乘风飞翔",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "飞行"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c073",
+    "title": "神奇校车·第一次感恩节",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "节日"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c074",
+    "title": "神奇校车·体验心脏",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "人体"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c075",
+    "title": "神奇校车·冬眠",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "动物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c076",
+    "title": "神奇校车·北极探险",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "地理"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c077",
+    "title": "神奇校车·困在网中",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "昆虫"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c078",
+    "title": "神奇校车·飞离鸟巢",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "鸟类"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c079",
+    "title": "神奇校车·建造自由女神像",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "建筑"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c080",
+    "title": "神奇校车·疯狂的树叶旅行",
+    "subtitle": "",
+    "authors": [
+      "[美] 乔安娜·柯尔"
+    ],
+    "illustrators": [
+      "[美] 布鲁斯·迪根"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "神奇校车",
+    "ageText": "3–10 岁",
+    "ageMin": 3,
+    "ageMax": 10,
+    "category": "科普百科",
+    "tags": [
+      "神奇校车",
+      "植物"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.3,
+    "ratingCount": 889,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c081",
+    "title": "乐队演出，开始啦（The Band Plays On）",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [
+      "刘育红"
+    ],
+    "editors": [
+      "学乐亚洲"
+    ],
+    "publisher": "浙江少年儿童出版社",
+    "series": "开心时机",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "音乐",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c082",
+    "title": "巴巴爸爸建新家",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "家庭"
+    ],
+    "note": "",
+    "cover": "covers/c082.jpg",
+    "isbn": "9787544810784",
+    "year": "2010",
+    "originalTitle": "La maison de Barbapapa",
+    "summary": "有了七个可爱的巴巴宝宝，巴巴爸爸原来的家就太小了。他们搬到了附近的一所旧房子里。没过多久，城市拆迁队来了，好多凶恶的大机器把他们的房子拆掉了。于是，巴巴爸爸一家来到一座美丽的小山上，建了一个漂亮的巴巴新家。可是，城市拆迁队又来了！真是太可恶了，看巴巴爸爸一家怎么对付它们吧！",
+    "rating": 9.5,
+    "ratingCount": 360,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c083",
+    "title": "巴巴爸爸找巴巴妈妈",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "亲情"
+    ],
+    "note": "",
+    "cover": "covers/c083.jpg",
+    "isbn": "9787544810791",
+    "year": "2010",
+    "originalTitle": "Le voyage de Barbapapa",
+    "summary": "一天，巴巴爸爸不高兴了，他想要一个巴巴妈妈。弗朗斯瓦和好朋友克劳迪娅决定帮爸爸巴巴一起去寻找巴巴妈妈。他们去了伦敦、印度、纽约，甚至还飞到了好多奇怪的星球，都没有找到巴巴妈妈。他们只好回家了。这时，院子里突然冒出来一个巴巴妈妈！巴巴爸爸和巴巴妈妈相爱了，他们还生出了七个巴巴宝宝呢。",
+    "rating": 9.3,
+    "ratingCount": 405,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c084",
+    "title": "巴巴爸爸回到地球",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "环保"
+    ],
+    "note": "",
+    "cover": "covers/c084.jpg",
+    "isbn": "9787544810777",
+    "year": "2010",
+    "originalTitle": "L&#39;arche de Barbapapa",
+    "summary": "地球上，河水被污染了，好多动物都生病了。猎人们还四处抓捕动物，动物们全都逃到了“巴巴爸爸避难所”。可是，避难所的围墙挡不住城市里的噪声和污染。巴巴爸爸他们造了一艘宇宙飞船，带着他们的朋友们飞到了一个绿色的星球，直到地球上的人们后悔了，开始想念那些美丽的花儿和可爱的动物……",
+    "rating": 9.2,
+    "ratingCount": 101,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c085",
+    "title": "巴巴爸爸的学校",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "学校"
+    ],
+    "note": "",
+    "cover": "covers/c085.jpg",
+    "isbn": "9787544810760",
+    "year": "2010",
+    "originalTitle": "L&#39;école de Barbapapa",
+    "summary": "巴巴爸爸建学校了，在巴巴学校里，喜欢唱歌和跳舞的小朋友，可以上巴巴拉拉和巴巴贝尔的音乐课；喜欢机器和电力的小朋友，可以上巴巴布莱特的课；喜欢画画的小朋友，可以跟着巴巴伯学……巴巴爸爸一家可以变来变去，他们连学习用具都不用买了！孩子们在巴巴学校里学会了种植物、做陶器、搭树屋……真是令人羡慕的学校啊。",
+    "rating": 9.3,
+    "ratingCount": 341,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c086",
+    "title": "巴巴爸爸的火星旅行",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "太空"
+    ],
+    "note": "",
+    "cover": "covers/c086.jpg",
+    "isbn": "9787544813464",
+    "year": "2010",
+    "originalTitle": "Barbapapa sur Mars",
+    "summary": "一天，巴巴布莱特收听到一段来自火星的音乐。原来火星上也有这么好听的音乐，巴巴爸爸一家决定去火星上看看。火星的表面全是石头，光秃秃的，可是巴巴爸爸一家在深深的峡谷里，发现了神奇的蓝色植物，好听的音乐就是这些植物发出的吗？",
+    "rating": 9.3,
+    "ratingCount": 201,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c087",
+    "title": "巴巴爸爸搬大树",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "环保"
+    ],
+    "note": "",
+    "cover": "covers/c087.jpg",
+    "isbn": "9787544813440",
+    "year": "2010",
+    "originalTitle": "L&#39;arbre de Barbapapa",
+    "summary": "夏天快结束了，巴巴爸爸一家到山上摘蓝莓。水中的一个土堆上，有一丛蓝莓长得特别好。旁边有一棵大树，那是猫头鹰的家。可是这棵树快要倒掉了，巴巴爸爸得帮帮它。没想到的是，树底下还有海狸一家呢，大树移走了，他们的家没了，怎么办呢？",
+    "rating": 9.2,
+    "ratingCount": 236,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c088",
+    "title": "巴巴爸爸和圣诞礼物",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "节日"
+    ],
+    "note": "",
+    "cover": "covers/c088.jpg",
+    "isbn": "9787544813433",
+    "year": "2010",
+    "originalTitle": "L&#39;hiver de Barbapapa",
+    "summary": "圣诞节到了，圣诞老人悄悄送来了圣诞礼物。巴巴祖收到了一份特别大的礼物——一群漂亮的热带鸟儿。这些鸟儿受不了北方寒冷的天气。巴巴爸爸他们想尽了办法帮这些鸟儿们取暖，可是鸟儿们一直快乐不起来，巴巴爸爸决定让鸟儿们回到自己的家乡……",
+    "rating": 9.1,
+    "ratingCount": 238,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c089",
+    "title": "巴巴爸爸去度假",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "旅行"
+    ],
+    "note": "",
+    "cover": "covers/c089.jpg",
+    "isbn": "9787544813426",
+    "year": "2010",
+    "originalTitle": "Les vacances de Barbapapa",
+    "summary": "一个漫长的冬天，巴巴爸爸一家决定去大海上的热带小岛度假。巴巴宝宝们在海里潜水，品尝各种各样的水果，一直玩到太阳下山。早上起来，巴巴拉拉和巴巴伯因为早茶里的一根毛发大吵起来，其他巴巴宝宝们也加入了争吵的队伍。大吵之后，他们谁也不理谁，还各自搭起自己的帐篷，谁知一场涂料大战随后开始……",
+    "rating": 9.2,
+    "ratingCount": 255,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c090",
+    "title": "巴巴爸爸的马戏团",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787544813419",
+    "year": "2010",
+    "originalTitle": "Le théâtre de Barbapapa",
+    "summary": "马戏团来啦！可是不能在村子里表演，孩子们好失望啊！巴巴爸爸决定组织一场演出。可里可里巴巴变，演出游行开始了！孩子们玩起了旋转木马、摩天轮，还有过山车。最令人期待的是在巴巴剧场里演出的《巴巴骑士的传说》，这是一处由巴巴利波编剧，五位巴巴宝宝共同主演的精彩话剧……",
+    "rating": 9.3,
+    "ratingCount": 226,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c091",
+    "title": "巴巴爸爸的诞生",
+    "subtitle": "",
+    "authors": [
+      "[法] 安娜特·缇森 & 德鲁斯·泰勒"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "巴巴爸爸",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "巴巴爸爸",
+      "家庭"
+    ],
+    "note": "",
+    "cover": "covers/c091.jpg",
+    "isbn": "9787544810807",
+    "year": "2010",
+    "originalTitle": "Barbapapa",
+    "summary": "一天，弗朗斯瓦的花园里，长出了一个巴巴爸爸。巴巴爸爸的个头太大了，没有地方可以住。他只好在小镇上四处游逛，刚好碰到一座楼房着火了，他救了所有人，还帮动物园把危险的非洲豹送回去，一下子，巴巴爸爸成了人们心里的大英雄，弗朗斯瓦的爸爸也在院子里给巴巴爸爸做了一个大小正好的房子，巴巴爸爸终于有了自己的家。",
+    "rating": 9.4,
+    "ratingCount": 594,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c092",
+    "title": "大呼惊奇的宝藏",
+    "subtitle": "",
+    "authors": [
+      "[英] 大卫·斯图尔特"
+    ],
+    "illustrators": [
+      "[英] 史蒂夫·路易斯"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "人民邮电出版社",
+    "series": "大英儿童百科·地球冒险计划",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "历史",
+      "探险"
+    ],
+    "note": "",
+    "cover": "covers/c092.jpg",
+    "isbn": "9787115599049",
+    "year": "2023",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c093",
+    "title": "蚂蚁和西瓜",
+    "subtitle": "",
+    "authors": [
+      "[日] 田村茂"
+    ],
+    "illustrators": [
+      "[日] 田村茂"
+    ],
+    "translators": [
+      "蒲蒲兰"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "蚂蚁",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.6,
+    "ratingCount": 627,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c094",
+    "title": "与众不同的河流",
+    "subtitle": "",
+    "authors": [
+      "[英] 戴维·阿博特"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "人民邮电出版社",
+    "series": "大英儿童百科·地球冒险计划",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "地理",
+      "河流"
+    ],
+    "note": "",
+    "cover": "covers/c094.jpg",
+    "isbn": "9787115597052",
+    "year": "2023",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c095",
+    "title": "牙齿大街的新鲜事",
+    "subtitle": "",
+    "authors": [
+      "[德] 安娜·鲁斯曼"
+    ],
+    "illustrators": [],
+    "translators": [
+      "王从兵"
+    ],
+    "editors": [],
+    "publisher": "北京科学技术出版社",
+    "series": "德国精选科学图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "科普百科",
+    "tags": [
+      "牙齿",
+      "健康"
+    ],
+    "note": "",
+    "cover": "covers/c095.jpg",
+    "isbn": "9787530451359",
+    "year": "2011",
+    "originalTitle": "",
+    "summary": "《牙齿大街的新鲜事》内容简介：哈克和迪克这两个小东西看起来古灵精怪，其实是两个野心勃勃的危险分子——他们在牙齿上挖洞建房，不仅要修建自己的舒适小窝，还梦想着修建可以出租的豪华公寓…… 就在他们的梦想快要实现的时候，一把大刷子带着很多警察出现在牙齿大街上。哈克和迪克贮藏的粮食几乎被一扫而空。更可怕的事情还在后面，一个巨大的钩子从天而降，伸向了哈克和迪克的家…… 哈克和迪克的命运将会怎样呢？那些警察是从哪里来的呢？牙齿大街还能恢复往日的平静吗？ 看完这本图画书之后，聪明的小朋友们肯定会知道，怎样做才能不让哈克和迪克这样的小东西在我们的嘴巴里干坏事！",
+    "rating": 8.7,
+    "ratingCount": 1414,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c096",
+    "title": "肚子里有个火车站",
+    "subtitle": "",
+    "authors": [
+      "[德] 安娜·鲁斯曼"
+    ],
+    "illustrators": [],
+    "translators": [
+      "王从兵"
+    ],
+    "editors": [],
+    "publisher": "北京科学技术出版社",
+    "series": "德国精选科学图画书",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "科普百科",
+    "tags": [
+      "消化",
+      "健康"
+    ],
+    "note": "",
+    "cover": "covers/c096.jpg",
+    "isbn": "9787530451342",
+    "year": "2011",
+    "originalTitle": "Próxima Parada: Estação Barriga!",
+    "summary": "《德国精选科学图画书:肚子里有个火车站》内容简介：茱莉娅吃得太多、太快，所以她的肚子里出事了！饭菜一大块一大块地掉进肚子火车站里，堆得像小山一样高。这可害惨了肚子里的小精灵们，他们冒着被砸晕的危险拼命干活，想把这些食物统统装上火车，送到弯弯曲曲的隧道里去。可是没想到，还有更大的暴风雪在等着他们。小精灵们被激怒了，他们游行示威、罢工抗议……肚子火车站里一片混乱。小精灵们能渡过这个难关吗？肚子火车站究竟是怎样一个地方？神秘的隧道会通向哪里呢？这本独具创意的图画书会带领读者参观肚子火车站，以一种极其有趣的方式使我们了解自己的消化系统，从而帮助我们养成健康的饮食习惯。",
+    "rating": 9,
+    "ratingCount": 1622,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c097",
+    "title": "彩虹色的花",
+    "subtitle": "",
+    "authors": [
+      "[波兰] 麦克·格雷涅茨"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "分享",
+      "经典"
+    ],
+    "note": "",
+    "cover": "covers/c097.jpg",
+    "isbn": "9787539130460",
+    "year": "2005",
+    "originalTitle": "",
+    "summary": "早春的一天，雪还没有化掉，在原野上突然开了一朵彩虹色的花。终于能见到太阳了，她十分高兴，由衷地愿意跟每个人分享自己的快乐。 每次路过她身旁的都是一些善良可爱的小家伙，彩虹色的花总是很热情地帮助它们，很慷慨地把她的花瓣一片一片地给了蚂蚁、蜥蝎、老鼠、小鸟、刺猬……小家伙们每次都心满意足地走了，彩虹色的花也分享着它们的快乐。 随着季节的变换，彩虹色的花慢慢枯萎老去，被掩盖在白茫茫的雪地下。虽然她离开了现世，却给大家留下了一片温情。冬去春来，彩虹色的花又回来了，又见到太阳……生命可以轮回，乐于助人的精神则永存其中，给读者留下无穷的意味。",
+    "rating": 8.5,
+    "ratingCount": 1880,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c098",
+    "title": "全脑注意力培育·课堂用书",
+    "subtitle": "",
+    "authors": [
+      "任国强"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "崔梦素"
+    ],
+    "publisher": "",
+    "series": "全脑培育",
+    "ageText": "4–7 岁",
+    "ageMin": 4,
+    "ageMax": 7,
+    "category": "益智游戏",
+    "tags": [
+      "注意力",
+      "益智"
+    ],
+    "note": "",
+    "cover": "covers/c098.jpg",
+    "isbn": "9787880125559",
+    "year": "1900",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c099",
+    "title": "全脑记忆力培育",
+    "subtitle": "",
+    "authors": [
+      "任国强"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "崔梦素"
+    ],
+    "publisher": "",
+    "series": "全脑培育",
+    "ageText": "4–7 岁",
+    "ageMin": 4,
+    "ageMax": 7,
+    "category": "益智游戏",
+    "tags": [
+      "记忆力",
+      "益智"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c100",
+    "title": "在教室吵架了没关系",
+    "subtitle": "",
+    "authors": [
+      "[日] 丘修三"
+    ],
+    "illustrators": [
+      "[日] 长谷川知子"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "河北教育出版社",
+    "series": "在教室",
+    "ageText": "5–9 岁",
+    "ageMin": 5,
+    "ageMax": 9,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "交友"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c101",
+    "title": "在教室说错了没关系",
+    "subtitle": "",
+    "authors": [
+      "[日] 丘修三"
+    ],
+    "illustrators": [
+      "[日] 长谷川知子"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "河北教育出版社",
+    "series": "在教室",
+    "ageText": "5–9 岁",
+    "ageMin": 5,
+    "ageMax": 9,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "勇气"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c102",
+    "title": "米拉小人马戏团",
+    "subtitle": "",
+    "authors": [
+      "[法] 埃里克·格里"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "",
+    "series": "米拉小人",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "马戏团",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c103",
+    "title": "把时间装进袋子的魔法师",
+    "subtitle": "",
+    "authors": [
+      "珍·泰伯妮·米瑟莱兹"
+    ],
+    "illustrators": [],
+    "translators": [
+      "蔡艳楠"
+    ],
+    "editors": [],
+    "publisher": "江西美术出版社",
+    "series": "",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "时间",
+      "想象"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787548045014",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c104",
+    "title": "爷爷一定有办法",
+    "subtitle": "",
+    "authors": [
+      "[加] 菲比·吉尔曼"
+    ],
+    "illustrators": [
+      "[加] 菲比·吉尔曼"
+    ],
+    "translators": [
+      "宋珮"
+    ],
+    "editors": [],
+    "publisher": "明天出版社",
+    "series": "",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "亲情",
+      "经典"
+    ],
+    "note": "",
+    "cover": "covers/c104.jpg",
+    "isbn": "9787533257767",
+    "year": "2008",
+    "originalTitle": "",
+    "summary": "《爷爷一定有办法》讲的是约瑟从小就和爷爷建立起深厚的感情。他相信爷爷一定有办法把旧东西变成新的东西。荣获加拿大克力斯堤先生书奖、露丝•史瓦兹奖及维琪•麦卡夫奖的《爷爷一定有办法》原本是一个流传已久的民间故事，作者用重复而富有节奏和文字来重述，既温馨又朗朗上口。图画则细腻地描绘出充满浓厚人情味的小镇和约瑟的家庭，不管是人们丰富的表情、家具、物品，都非常生动、传神。画面下方的老鼠家庭更带来额外的阅读乐趣。 海报：",
+    "rating": 9.2,
+    "ratingCount": 1180,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c105",
+    "title": "艾玛·花格子大象艾玛",
+    "subtitle": "",
+    "authors": [
+      "[英] 大卫·麦基"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "少年儿童出版社",
+    "series": "花格子大象艾玛",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "自我认同",
+      "经典"
+    ],
+    "note": "",
+    "cover": "covers/c105.jpg",
+    "isbn": "9787532465460",
+    "year": "1900",
+    "originalTitle": "",
+    "summary": "Elmer the Patchwork Elephant is a children&#39;s picture book series by the British author David McKee.",
+    "rating": 8.1,
+    "ratingCount": 401,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c106",
+    "title": "好蛋",
+    "subtitle": "",
+    "authors": [
+      "[美] 菲莉·约翰"
+    ],
+    "illustrators": [
+      "[美] 皮特·奥斯瓦尔德"
+    ],
+    "translators": [
+      "漆仰平"
+    ],
+    "editors": [],
+    "publisher": "贵州人民出版社",
+    "series": "不完美小孩",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "自我认同",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "covers/c106.jpg",
+    "isbn": "9787221162021",
+    "year": "2021",
+    "originalTitle": "The Good Egg",
+    "summary": "好蛋是一盒鸡蛋中表现最好的，他乐于助人、遵守规矩，时刻以“完美”来要求自己，甚至用这样的标准来要求身边的朋友。他和其他十一枚不守规矩的蛋住在一起，好蛋希望这些小伙伴不要捣蛋，但没有人在乎……有一天，好蛋的头好痛，医生说他给自己的压力太大了。好蛋决定离开其他的蛋，独自去旅行……他要怎么治好头痛？他会想念小伙伴吗？ 编辑推荐： ☆兼具才华与颜值的畅销作家 动画领域的跨界“斜杠青年”=斩获无数奖项、暖心又幽默的童趣绘本 两次获得怀特朗读绘本奖的乔里·约翰与《愤怒的小鸟》动画电影视觉设计师皮特·奥斯瓦尔德强强联手，为孩子们创作了这套暖心又幽默的童趣绘本，一上市便获得了无数好评。 《好蛋》荣获2020年美国儿童和青少年选择奖金奖（4-8岁组）、2019年《纽约时报》图画书热卖榜榜首；青少年图书馆协会2019年选书等。 ☆萌趣的形象，爆笑的故事，反转的情节，大人...(展开全部)",
+    "rating": 8.9,
+    "ratingCount": 56,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c107",
+    "title": "步辇图·英明神武的唐太宗",
+    "subtitle": "",
+    "authors": [
+      "李丝",
+      "蓝星月 编"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江少年儿童出版社",
+    "series": "画说中国画",
+    "ageText": "5–10 岁",
+    "ageMin": 5,
+    "ageMax": 10,
+    "category": "文化传统",
+    "tags": [
+      "历史",
+      "名画"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c108",
+    "title": "儿童谜语猜猜猜",
+    "subtitle": "",
+    "authors": [
+      "武冀平"
+    ],
+    "illustrators": [
+      "赵敏"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "益智游戏",
+    "tags": [
+      "谜语",
+      "语言"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c109",
+    "title": "大卫惹麻烦",
+    "subtitle": "",
+    "authors": [
+      "[美] 大卫·香农"
+    ],
+    "illustrators": [
+      "[美] 大卫·香农"
+    ],
+    "translators": [
+      "余治莹"
+    ],
+    "editors": [],
+    "publisher": "河北教育出版社",
+    "series": "大卫系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "行为习惯",
+      "经典"
+    ],
+    "note": "",
+    "cover": "covers/c109.jpg",
+    "isbn": "9787543472259",
+    "year": "2009",
+    "originalTitle": "David gets in trouble",
+    "summary": "大卫又来了，经历了被妈妈说不，被老师说不的成长经验，大卫似乎并没有痛改前非，在这本书里，继续发挥超人能量，大惹麻烦！对比前面两本，读者会发现一些区别。在家里被妈妈说不的大卫年龄尚小，所犯的错误是那个年纪的孩子不可避免的，淘气好动的男孩子在年幼无知的时候闯祸并不意外，如果没有妈妈一声声地说 “不”他们怎么能知道日常生活里什么可以，什么不可以呢？在学校里的大卫，显然成长了一些，他所犯的那些错误都是出于身处新鲜的集体生活，希望展现自己，赢得大家关注的表现。当然，老师会告诉活泼淘气的大卫，纪律是学校生活最重要的学习环节。而这本《大卫惹麻烦》里，大卫明显地又成长了一些，拒绝进食、大声问话、出言不逊……等等行为，都显示着大卫在尝试支配自己的生活，然而就在他津津乐道地为自己惹的麻烦寻找借口的时候，他说谎了。细心的读者一定不难发现，淘气得出了圈儿的大卫其实单纯善良，...(展开全部)",
+    "rating": 8.6,
+    "ratingCount": 1878,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c110",
+    "title": "不要随便亲我",
+    "subtitle": "",
+    "authors": [
+      "孙晓玲"
+    ],
+    "illustrators": [
+      "青葫芦"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "广东人民出版社",
+    "series": "我的第一套自我保护意识培养绘本",
+    "ageText": "2–6 岁",
+    "ageMin": 2,
+    "ageMax": 6,
+    "category": "安全教育",
+    "tags": [
+      "自我保护",
+      "身体"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c111",
+    "title": "小牛顿问号探寻·飞上天啦",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "孙静"
+    ],
+    "publisher": "长江出版社",
+    "series": "小牛顿问号探寻",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "科普百科",
+    "tags": [
+      "飞机",
+      "飞行"
+    ],
+    "note": "",
+    "cover": "covers/c111.jpg",
+    "isbn": "9787549238354",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c112",
+    "title": "小牛顿问号探寻·生日派对",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "孙静"
+    ],
+    "publisher": "长江出版社",
+    "series": "小牛顿问号探寻",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "科普百科",
+    "tags": [
+      "物理",
+      "化学"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c113",
+    "title": "小牛顿问号探寻·忙碌小镇",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "孙静"
+    ],
+    "publisher": "长江出版社",
+    "series": "小牛顿问号探寻",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "科普百科",
+    "tags": [
+      "交通工具",
+      "机械"
+    ],
+    "note": "",
+    "cover": "covers/c113.jpg",
+    "isbn": "9787549238514",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c114",
+    "title": "月亮的味道",
+    "subtitle": "",
+    "authors": [
+      "[波兰] 麦克·格雷涅茨",
+      "彭君群"
+    ],
+    "illustrators": [
+      "[波兰] 麦克·格雷涅茨"
+    ],
+    "translators": [
+      "彭懿"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "分享",
+      "想象"
+    ],
+    "note": "",
+    "cover": "covers/c114.jpg",
+    "isbn": "9787539135892",
+    "year": "2007",
+    "originalTitle": "",
+    "summary": "夜的故事总是充满魅力的，以夜色做背景，凹凸不平的画布、浮雕式的涂层，让人忍不住想上去触摸一把。厚重的色调，给人以心理上的依托。 动物的每一次叠加，并不是简简单单的重现。每个动物，每一次变化都用不同的方向、不同的角度在释放着他们的力量，一起向上支撑着。 夜色下的月亮是轻盈的，它在游戏着，游戏的名称也许叫“逗你玩”！直到它累了、玩够了。动物们终于尝到了月亮的滋味，尝到了辛劳的回报。吃饱了、吃累了... 最后的结局来得突兀而谐趣，充盈着童稚童真的趣味。一本不可多得的好书！",
+    "rating": 8.7,
+    "ratingCount": 2332,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c115",
+    "title": "勇气·COURAGE",
+    "subtitle": "",
+    "authors": [
+      "[美] 伯纳德·韦伯"
+    ],
+    "illustrators": [],
+    "translators": [
+      "阿甲"
+    ],
+    "editors": [],
+    "publisher": "",
+    "series": "",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "勇气",
+      "成长"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.7,
+    "ratingCount": 1184,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c116",
+    "title": "我的情绪小怪兽",
+    "subtitle": "",
+    "authors": [
+      "[西班牙] 安娜·耶纳斯"
+    ],
+    "illustrators": [
+      "[西班牙] 安娜·耶纳斯"
+    ],
+    "translators": [
+      "叶淑吟"
+    ],
+    "editors": [],
+    "publisher": "明天出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "情绪认知",
+      "颜色"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787533288129",
+    "year": "2017",
+    "originalTitle": "",
+    "summary": "出版社: 明天出版社; 第1版 (2017年5月1日) 外文书名: El monstre de colors 丛书名: 信谊世界精选图画书 精装: 40页 读者对象: 3-6岁 语种： 简体中文 开本: 12 ISBN: 9787533288129 条形码: 9787533288129 商品尺寸: 25 x 25 x 1 cm 商品重量: 522 g 品牌: 信谊 ASIN: B073FG48LX 西班牙幼儿园指定使用的情绪教材 帮助孩子分辨情绪、理解情绪、表达情绪、调节情绪 关于情绪的书中，像莫丽•邦的《菲菲生气了》阐述了孩子如何处理特定的情感，而《我的情绪小怪兽》则探讨了孩子们会经历的不同的感受。这本书告诉我们：用可爱的角色和故事引入关于情绪的对话，会有意想不到的效果。 ——美国《学校图书馆期刊》 幼童内心也有丰富的情绪，只不过他们不会用语言表达...(展开全部)",
+    "rating": 9,
+    "ratingCount": 865,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c117",
+    "title": "小怪兽阿蒙·吃还是不吃（Love Monster）",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "[英] 瑞秋·布莱特 著"
+    ],
+    "translators": [
+      "王璐璐"
+    ],
+    "editors": [],
+    "publisher": "",
+    "series": "小怪兽阿蒙",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "吃饭",
+      "习惯"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c118",
+    "title": "自由颂歌",
+    "subtitle": "",
+    "authors": [
+      "[法] 玛丽·弗朗西斯·雪弗隆"
+    ],
+    "illustrators": [
+      "[法] 马蒂尔德·曼侬"
+    ],
+    "translators": [
+      "谭婧"
+    ],
+    "editors": [],
+    "publisher": "江西美术出版社",
+    "series": "",
+    "ageText": "5–10 岁",
+    "ageMin": 5,
+    "ageMax": 10,
+    "category": "故事绘本",
+    "tags": [
+      "自由",
+      "自然"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c119",
+    "title": "朋友之书·The Great Big Book of Friends",
+    "subtitle": "",
+    "authors": [
+      "[英] 玛丽·霍夫曼"
+    ],
+    "illustrators": [
+      "[英] 罗丝·阿斯奎思"
+    ],
+    "translators": [
+      "赵晓华"
+    ],
+    "editors": [],
+    "publisher": "青岛出版社",
+    "series": "",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "友情",
+      "交友"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.6,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c120",
+    "title": "活了100万次的猫",
+    "subtitle": "",
+    "authors": [
+      "[日] 佐野洋子"
+    ],
+    "illustrators": [],
+    "translators": [
+      "唐亚明"
+    ],
+    "editors": [],
+    "publisher": "接力出版社",
+    "series": "",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "生命",
+      "爱与失去"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 21766,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c121",
+    "title": "安的种子",
+    "subtitle": "",
+    "authors": [
+      "王早早"
+    ],
+    "illustrators": [
+      "黄丽"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "海燕出版社",
+    "series": "绘本中国·心理自助读物",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "耐心",
+      "禅意"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c122",
+    "title": "当不了第一名也没关系",
+    "subtitle": "",
+    "authors": [
+      "梁熙曼 绘画"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "刘桂梅"
+    ],
+    "publisher": "三辰影库音像出版社",
+    "series": "勇气和信心培养图画书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "抗挫",
+      "正确看待成败"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787558578144",
+    "year": "",
+    "originalTitle": "",
+    "summary": "本书适合3～6岁儿童阅读。本书提出了小朋友成长过程中必须面对的一些问题，以鲜活的实例、有趣的故事和简明的说理性语言相结合，针对性的配以各种小贴士、小考题等迎合内文，延伸内文故事，还配有可爱的小漫画来鼓励孩子，让他们认识到生气、难过、害怕、沮丧等等所有这些情绪都是合乎情理的，帮助孩子面对和调解自我情绪，克服恐惧，对抗挫折，学会豁达地看待事物，在成长中获得信心和力量，变得勇敢且自信！《当不了第一名也没关系》主要讲述了多才多艺的彤彤在班级里一直被众星捧月般对待，各方面都是第一名。直到一名叫甜甜的女同学出现，彤彤身上的光环一下子失去了，再也不是第一名了，这样彤彤根本无法面对。后来彤彤通过和甜甜接触，明白了其实第一名真的没有那么重要，最后还和甜甜成了好朋友。",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c123",
+    "title": "勇敢做自己·You Be You",
+    "subtitle": "",
+    "authors": [
+      "[美] 琳达·克兰兹"
+    ],
+    "illustrators": [
+      "[美] 琳达·克兰兹"
+    ],
+    "translators": [
+      "薛亚男"
+    ],
+    "editors": [],
+    "publisher": "北京科学技术出版社",
+    "series": "",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "自我认同",
+      "自信"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c124",
+    "title": "我喜欢自己",
+    "subtitle": "",
+    "authors": [
+      "[美] 南希·卡尔森"
+    ],
+    "illustrators": [
+      "[美] 南希·卡尔森"
+    ],
+    "translators": [
+      "余治莹"
+    ],
+    "editors": [],
+    "publisher": "河北教育出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "自我认同",
+      "自信"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c125",
+    "title": "我有我的小秘密",
+    "subtitle": "",
+    "authors": [
+      "孙晓玲"
+    ],
+    "illustrators": [
+      "青葫芦"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "广东人民出版社",
+    "series": "我的第一套自我保护意识培养绘本",
+    "ageText": "2–6 岁",
+    "ageMin": 2,
+    "ageMax": 6,
+    "category": "安全教育",
+    "tags": [
+      "隐私保护",
+      "自我保护"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c126",
+    "title": "不要别人的东西",
+    "subtitle": "",
+    "authors": [
+      "孙晓玲"
+    ],
+    "illustrators": [
+      "青葫芦"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "广东人民出版社",
+    "series": "我的第一套自我保护意识培养绘本",
+    "ageText": "2–6 岁",
+    "ageMin": 2,
+    "ageMax": 6,
+    "category": "安全教育",
+    "tags": [
+      "物权",
+      "行为规范"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c127",
+    "title": "学会提防陌生人",
+    "subtitle": "",
+    "authors": [
+      "孙晓玲"
+    ],
+    "illustrators": [
+      "青葫芦"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "广东人民出版社",
+    "series": "我的第一套自我保护意识培养绘本",
+    "ageText": "2–6 岁",
+    "ageMin": 2,
+    "ageMax": 6,
+    "category": "安全教育",
+    "tags": [
+      "防拐",
+      "安全"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c128",
+    "title": "遇到意外不要慌",
+    "subtitle": "",
+    "authors": [
+      "孙晓玲"
+    ],
+    "illustrators": [
+      "青葫芦"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "广东人民出版社",
+    "series": "我的第一套自我保护意识培养绘本",
+    "ageText": "2–6 岁",
+    "ageMin": 2,
+    "ageMax": 6,
+    "category": "安全教育",
+    "tags": [
+      "应急",
+      "安全"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c129",
+    "title": "太阳晚上到哪儿去了？",
+    "subtitle": "",
+    "authors": [
+      "[美] 米拉·金斯伯",
+      "[美] 荷西·阿雷哥"
+    ],
+    "illustrators": [
+      "[美] 艾琳娜·杜兰"
+    ],
+    "translators": [
+      "林良"
+    ],
+    "editors": [],
+    "publisher": "",
+    "series": "",
+    "ageText": "2–6 岁",
+    "ageMin": 2,
+    "ageMax": 6,
+    "category": "科普百科",
+    "tags": [
+      "天文",
+      "自然现象"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c130",
+    "title": "蚯蚓的日记",
+    "subtitle": "",
+    "authors": [
+      "[美] 朵琳·克罗宁"
+    ],
+    "illustrators": [
+      "[美] 哈利·布里斯"
+    ],
+    "translators": [
+      "陈宏淑"
+    ],
+    "editors": [],
+    "publisher": "明天出版社",
+    "series": "",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "自然",
+      "日记"
+    ],
+    "note": "",
+    "cover": "covers/c130.jpg",
+    "isbn": "9787533273477",
+    "year": "2013",
+    "originalTitle": "",
+    "summary": "《蚯蚓的日记》是一本极为有趣的图画书，它以日记的书写方式，记录和表述了小蚯蚓对自己、家庭、朋友，甚至地球的点点滴滴观察和感受，以及对自我、未来的想法，很能得到孩子的认同。《蚯蚓的日记》情节幽默，人物造型可爱滑稽，一些搞怪逗笑的细节令人拍案叫绝。不仅帮助孩子培养乐观向上的态度、多元思考的习惯，还传达了有关不同生物和地球的相关知识。 点击链接进入老版： 蚯蚓的日记 海报：",
+    "rating": 9.2,
+    "ratingCount": 654,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c131",
+    "title": "大脚丫跳芭蕾",
+    "subtitle": "",
+    "authors": [
+      "[美] 埃米·扬"
+    ],
+    "illustrators": [
+      "[美] 埃米·扬"
+    ],
+    "translators": [
+      "柯倩华"
+    ],
+    "editors": [],
+    "publisher": "河北教育出版社",
+    "series": "",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "坚持",
+      "梦想"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.5,
+    "ratingCount": 1238,
+    "ratingSource": "estimate"
+  },
+  {
+    "title": "奇特非凡的岛屿",
+    "subtitle": "",
+    "authors": [
+      "[瑞士] 萨布丽娜·布斯"
+    ],
+    "illustrators": [
+      "[英] 凯瑞·海因德曼"
+    ],
+    "translators": [
+      "于时雨"
+    ],
+    "editors": [],
+    "publisher": "人民邮电出版社",
+    "year": "",
+    "isbn": "",
+    "series": "大英儿童百科·地球冒险计划",
+    "category": "科普百科",
+    "originalTitle": "",
+    "cover": "",
+    "summary": "",
+    "note": "",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "tags": [
+      "地理",
+      "岛屿"
+    ],
+    "id": "c132",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c133",
+    "title": "我要更自信·火鸡图图的故事",
+    "subtitle": "",
+    "authors": [
+      "[美] 蒂姆·霍洛威"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "化学工业出版社",
+    "series": "儿童情绪管理与性格培养绘本",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "自信",
+      "勇气"
+    ],
+    "note": "美国心理学会APA，与第58本同名不同书",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c134",
+    "title": "乌鸦天妇罗店（注音版）",
+    "subtitle": "",
+    "authors": [
+      "[日] 加古里子"
+    ],
+    "illustrators": [],
+    "translators": [
+      "[日] 猿渡静子"
+    ],
+    "editors": [],
+    "publisher": "新星出版社",
+    "series": "乌鸦开店系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "生活",
+      "趣味"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.8,
+    "ratingCount": 444,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c135",
+    "title": "乌鸦蔬果店（注音版）",
+    "subtitle": "",
+    "authors": [
+      "[日] 加古里子"
+    ],
+    "illustrators": [],
+    "translators": [
+      "[日] 猿渡静子"
+    ],
+    "editors": [],
+    "publisher": "新星出版社",
+    "series": "乌鸦开店系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "生活",
+      "趣味"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.8,
+    "ratingCount": 444,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c136",
+    "title": "抱抱我（Hug Me）",
+    "subtitle": "",
+    "authors": [
+      "[意] 西蒙娜·奇劳洛"
+    ],
+    "illustrators": [
+      "[意] 西蒙娜·奇劳洛"
+    ],
+    "translators": [
+      "余治莹"
+    ],
+    "editors": [],
+    "publisher": "长江少年儿童出版社",
+    "series": "勇敢做自己·儿童心理绘本",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "拥抱",
+      "情感"
+    ],
+    "note": "法国博洛尼亚获奖作品",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c137",
+    "title": "乌鸦荞麦面店（注音版）",
+    "subtitle": "",
+    "authors": [
+      "[日] 加古里子"
+    ],
+    "illustrators": [],
+    "translators": [
+      "[日] 猿渡静子"
+    ],
+    "editors": [],
+    "publisher": "新星出版社",
+    "series": "乌鸦开店系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "生活",
+      "趣味"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.8,
+    "ratingCount": 444,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c138",
+    "title": "乌鸦面包店（注音版）",
+    "subtitle": "",
+    "authors": [
+      "[日] 加古里子"
+    ],
+    "illustrators": [],
+    "translators": [
+      "[日] 猿渡静子"
+    ],
+    "editors": [],
+    "publisher": "新星出版社",
+    "series": "乌鸦开店系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "生活",
+      "趣味"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.8,
+    "ratingCount": 444,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c139",
+    "title": "乌鸦糕点店（注音版）",
+    "subtitle": "",
+    "authors": [
+      "[日] 加古里子"
+    ],
+    "illustrators": [],
+    "translators": [
+      "[日] 猿渡静子"
+    ],
+    "editors": [],
+    "publisher": "新星出版社",
+    "series": "乌鸦开店系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "生活",
+      "趣味"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.8,
+    "ratingCount": 444,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c140",
+    "title": "自律·改变命运",
+    "subtitle": "",
+    "authors": [
+      "郝文龙 编"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "山东科学技术出版社",
+    "series": "",
+    "ageText": "10–12 岁",
+    "ageMin": 10,
+    "ageMax": 12,
+    "category": "成长励志",
+    "tags": [
+      "自律",
+      "习惯"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c141",
+    "title": "神探迈克狐·千面怪盗篇·真相只有一个",
+    "subtitle": "",
+    "authors": [
+      "多多罗"
+    ],
+    "illustrators": [
+      "思想虫工作室"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "湖南文艺出版社",
+    "series": "神探迈克狐",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "故事绘本",
+    "tags": [
+      "推理",
+      "悬疑"
+    ],
+    "note": "定制漫画版",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c142",
+    "title": "我要找到朗朗",
+    "subtitle": "",
+    "authors": [
+      "[法] 克利斯提昂·约里波瓦"
+    ],
+    "illustrators": [
+      "[法] 克利斯提昂·艾利施"
+    ],
+    "translators": [
+      "郑迪蔚"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "不一样的卡梅拉",
+    "ageText": "4–8 岁",
+    "ageMin": 4,
+    "ageMax": 8,
+    "category": "故事绘本",
+    "tags": [
+      "冒险",
+      "成长"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9.4,
+    "ratingCount": 2631,
+    "ratingSource": "estimate"
+  },
+  {
+    "title": "不可思议的动物",
+    "subtitle": "",
+    "authors": [
+      "[瑞士] 萨布丽娜·布斯"
+    ],
+    "illustrators": [
+      "[英] 凯瑞·海因德曼"
+    ],
+    "translators": [],
+    "editors": [],
+    "publisher": "人民邮电出版社",
+    "year": "",
+    "isbn": "",
+    "series": "大英儿童百科·地球冒险计划",
+    "category": "科普百科",
+    "originalTitle": "",
+    "cover": "",
+    "summary": "",
+    "note": "",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "tags": [
+      "动物",
+      "极地"
+    ],
+    "id": "c143",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c144",
+    "title": "控制脾气并不难",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "刘桂梅"
+    ],
+    "publisher": "三辰影库音像电子出版社",
+    "series": "勇气和信心培养图画书",
+    "ageText": "3–8 岁",
+    "ageMin": 3,
+    "ageMax": 8,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "脾气"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 7.3,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c145",
+    "title": "小鼹鼠和蝉宝宝",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [
+      "[日] 福泽由美子"
+    ],
+    "translators": [
+      "李丹"
+    ],
+    "editors": [],
+    "publisher": "江苏凤凰少年儿童出版社",
+    "series": "",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "自然",
+      "友情"
+    ],
+    "note": "暖房子绘本",
+    "cover": "covers/c145.jpg",
+    "isbn": "9787558411137",
+    "year": "2019",
+    "originalTitle": "",
+    "summary": "小鼹鼠住在地下的小房子里。他非常喜欢喝着蒲公英茶，品尝美味的点心。有一天，他正在散步，遇到了一只挖地道的小昆虫，原来是迷路的蝉宝宝，蝉宝宝已经饿得头昏目胀了。小鼹鼠热情地邀请蝉宝宝回家吃了一顿大餐，于是他俩住在了一起，成为了好朋友，一起度过了每一天……他们真的想永远这么幸福地生活下去，可是，既然有遇见，就会有分别的那一天……",
+    "rating": 7.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c146",
+    "title": "小卡车·小红和小黄",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "王志庚"
+    ],
+    "editors": [],
+    "publisher": "北京联合出版公司",
+    "series": "小卡车系列绘本",
+    "ageText": "2–5 岁",
+    "ageMin": 2,
+    "ageMax": 5,
+    "category": "故事绘本",
+    "tags": [
+      "交通",
+      "友情"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "9787550295476",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "author": "宫西达也",
+    "rating": 8.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c147",
+    "title": "小卡车·小红去送货",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "王志庚"
+    ],
+    "editors": [],
+    "publisher": "北京联合出版公司",
+    "series": "小卡车系列绘本",
+    "ageText": "2–5 岁",
+    "ageMin": 2,
+    "ageMax": 5,
+    "category": "故事绘本",
+    "tags": [
+      "交通",
+      "成长"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c148",
+    "title": "小卡车·小红和小黑",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "王志庚"
+    ],
+    "editors": [],
+    "publisher": "北京联合出版公司",
+    "series": "小卡车系列绘本",
+    "ageText": "2–5 岁",
+    "ageMin": 2,
+    "ageMax": 5,
+    "category": "故事绘本",
+    "tags": [
+      "交通",
+      "友情"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c149",
+    "title": "小卡车·小红和小粉",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "王志庚"
+    ],
+    "editors": [],
+    "publisher": "北京联合出版公司",
+    "series": "小卡车系列绘本",
+    "ageText": "2–5 岁",
+    "ageMin": 2,
+    "ageMax": 5,
+    "category": "故事绘本",
+    "tags": [
+      "交通",
+      "友情"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c150",
+    "title": "你看起来好像很好吃",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "杨文"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "亲情",
+      "爱与成长"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c151",
+    "title": "我是霸王龙",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "杨文"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "勇气",
+      "善良"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c152",
+    "title": "你真好",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "蒲蒲兰"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "友情",
+      "爱"
+    ],
+    "note": "",
+    "cover": "covers/c152.jpg",
+    "isbn": "9787539130491",
+    "year": "2005",
+    "originalTitle": "",
+    "summary": "霸王龙和薄片龙的基情故事",
+    "rating": 9.2,
+    "ratingCount": 4151,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c153",
+    "title": "遇到你，真好",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "蒲蒲兰"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "友情",
+      "爱"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c154",
+    "title": "最爱的，是我",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "晓晗"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "手足",
+      "爱"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c155",
+    "title": "赞成！赞成！",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "赵静"
+    ],
+    "editors": [],
+    "publisher": "",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "幽默",
+      "想象"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c156",
+    "title": "永远永远爱你",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "蒲蒲兰"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "亲情",
+      "爱"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c157",
+    "title": "我爱你",
+    "subtitle": "",
+    "authors": [
+      "[日] 宫西达也"
+    ],
+    "illustrators": [
+      "[日] 宫西达也"
+    ],
+    "translators": [
+      "蒲蒲兰"
+    ],
+    "editors": [],
+    "publisher": "二十一世纪出版社",
+    "series": "宫西达也恐龙系列",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "故事绘本",
+    "tags": [
+      "亲情",
+      "爱"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 9,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c158",
+    "title": "安徒生童话",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "崔钟雷"
+    ],
+    "publisher": "黑龙江美术出版社",
+    "series": "献给孩子的经典丛书·儿童枕边经典书系",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "童话故事",
+    "tags": [
+      "经典童话"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c159",
+    "title": "中国寓言故事（彩绘注音版）",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "金波"
+    ],
+    "publisher": "北京教育出版社",
+    "series": "大语文·小学语文课外阅读经典丛书",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "童话故事",
+    "tags": [
+      "寓言",
+      "传统文化"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c160",
+    "title": "妈妈我也可以·我自信",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "廉东星"
+    ],
+    "publisher": "武汉理工大学出版社",
+    "series": "培养孩子情商的小绘本",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "自信",
+      "情商"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c161",
+    "title": "妈妈我也可以·我不挑食",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "廉东星"
+    ],
+    "publisher": "武汉理工大学出版社",
+    "series": "培养孩子情商的小绘本",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "生活习惯",
+    "tags": [
+      "吃饭",
+      "习惯"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c162",
+    "title": "妈妈我也可以·我爱分享",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "廉东星"
+    ],
+    "publisher": "武汉理工大学出版社",
+    "series": "培养孩子情商的小绘本",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "分享",
+      "情商"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c163",
+    "title": "唐诗三百首",
+    "subtitle": "",
+    "authors": [
+      "[清] 蘅塘退士 编选"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "北京联合出版公司",
+    "series": "中华国学经典精粹",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "文化传统",
+    "tags": [
+      "唐诗",
+      "国学"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c164",
+    "title": "漫画女孩成长·启蒙",
+    "subtitle": "",
+    "authors": [
+      "胡歌 编"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江摄影出版社",
+    "series": "漫画女孩成长",
+    "ageText": "8–12 岁",
+    "ageMin": 8,
+    "ageMax": 12,
+    "category": "成长励志",
+    "tags": [
+      "女孩",
+      "成长"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c165",
+    "title": "十万个怎么办？·浩瀚宇宙",
+    "subtitle": "",
+    "authors": [
+      "知和阳光 编"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "天地出版社",
+    "series": "孩子爱看的科学小百科",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "科普百科",
+    "tags": [
+      "宇宙",
+      "天文"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c166",
+    "title": "不生气，好好地说",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "牛制革"
+    ],
+    "publisher": "四川美术出版社",
+    "series": "儿童语言表达绘本",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "情绪管理",
+    "tags": [
+      "情绪",
+      "表达"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.5,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c167",
+    "title": "一见你就好心情",
+    "subtitle": "",
+    "authors": [
+      "[英] 莉兹·克里莫"
+    ],
+    "illustrators": [],
+    "translators": [
+      "周高逸"
+    ],
+    "editors": [],
+    "publisher": "天津人民出版社",
+    "series": "",
+    "ageText": "5–10 岁",
+    "ageMin": 5,
+    "ageMax": 10,
+    "category": "故事绘本",
+    "tags": [
+      "友情",
+      "幽默"
+    ],
+    "note": "",
+    "cover": "covers/c167.jpg",
+    "isbn": "9787201146591",
+    "year": "2019",
+    "originalTitle": "BEST BEAR EVER！",
+    "summary": "畅销200万册漫画《你今天真好看》《我可以咬一口吗》作者莉兹·克里莫全新作品。 收录了莉兹•克里莫130多张超减压治愈漫画，新增许多蠢萌小动物，带来更多机智与欢乐。 ------ ◆超减压治愈漫画，让你开怀大笑，忘却生活的烦恼。 在这个脑洞大开的小世界里，有一群暖萌的小动物们：灰熊、兔子、大象、企鹅。它们用机智与幽默扫除你生活中的烦恼，送你每天一份好心情。 ------ ◆更加贴近日常生活的故事——这本书提到了你。 工作、学习、娱乐、健身、交友， 这本书的内容显然更与我们的日常生活息息相关，看到它们仿佛就像是看到我们自己和身边的朋友，不妨来“对号入座”吧！ ------ ◆新增许多蠢萌的小动物们：我很丑但是很温柔的鮟鱇，学到自闭的你刺猬，佛心猪小弟——不知道呀。 ------ ◆无论你的笑话有多冷，总有那么一个人愿意接你的梗；无论你的生活有多“丧”，...(展开全部)",
+    "rating": 7.7,
+    "ratingCount": 11262,
+    "ratingSource": "douban"
+  },
+  {
+    "id": "c168",
+    "title": "列那狐的故事",
+    "subtitle": "",
+    "authors": [
+      "[法] M.H. 吉罗夫人"
+    ],
+    "illustrators": [],
+    "translators": [
+      "胡耿 编"
+    ],
+    "editors": [],
+    "publisher": "应急管理出版社",
+    "series": "名师精析导读",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "童话故事",
+    "tags": [
+      "动物",
+      "机智"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 6.2,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c169",
+    "title": "一起长大的玩具",
+    "subtitle": "",
+    "authors": [
+      "金波"
+    ],
+    "illustrators": [],
+    "translators": [],
+    "editors": [],
+    "publisher": "浙江教育出版社",
+    "series": "金波童话散文精选",
+    "ageText": "6–12 岁",
+    "ageMin": 6,
+    "ageMax": 12,
+    "category": "童话故事",
+    "tags": [
+      "童年",
+      "散文"
+    ],
+    "note": "",
+    "cover": "",
+    "isbn": "",
+    "year": "",
+    "originalTitle": "",
+    "summary": "",
+    "rating": 8,
+    "ratingCount": 0,
+    "ratingSource": "estimate"
+  },
+  {
+    "id": "c170",
+    "title": "365夜睡前故事",
+    "subtitle": "",
+    "authors": [],
+    "illustrators": [],
+    "translators": [],
+    "editors": [
+      "安韶"
+    ],
+    "publisher": "待确认",
+    "series": "课外阅读经典名著",
+    "ageText": "3–6 岁",
+    "ageMin": 3,
+    "ageMax": 6,
+    "category": "童话故事",
+    "tags": [
+      "睡前故事"
+    ],
+    "note": "",
+    "cover": "covers/c170.jpg",
+    "isbn": "9787553717371",
+    "year": "2013",
+    "originalTitle": "",
+    "summary": "这是一本“眼镜叔叔”写给天下孩子们的睡前故事书，每一个故事都如春日午后的微风，和煦、温暖，在爸爸妈妈轻柔的朗读声里，孩子听着听着就愉快而恬静地进入了梦乡，让每一个夜晚都成为孩子快乐的“加油站”。 百变小精灵，小袋鼠的神奇口袋，打喷嚏的“餐桌”，会变幻的蝌蚪龙，有魔法的七个小仙女，想找工作的小动物，熊哥哥的“领带”…… 充满了丰富想象力的故事，伴随孩子无数次进入甜美的梦乡。 三五分钟就能读完，少见的生僻字也标注汉语拼音，宝宝出生前、出生后都能用。 附赠《经典睡前故事伴我眠》CD和网络在线下载MP3。特约广播电台主持人录制标准好声音，孩子喜欢听哪个，伸出小手点一下就行了。",
+    "rating": 7.6,
+    "ratingCount": 29,
+    "ratingSource": "douban"
+  }
+]
