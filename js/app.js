@@ -2,7 +2,7 @@
 
 const HALL = 'children';
 const state = {
-  books: [], childAge: null, childBirthday: '', pendingDelete: null, lookup: [],
+  books: [], childAge: null, childBirthday: '', pendingDelete: null, lookup: [], readOnly: false,
   viewIds: [], detailIndex: -1, seriesView: null, savedScroll: 0,
   drawerOpen: false, editingId: '', fixTarget: null, fixItems: [], detailBook: null
 };
@@ -140,16 +140,40 @@ async function request(url, options) {
   return data;
 }
 
+/* 静态托管（GitHub Pages）没有后端，设置存在浏览器本地 */
+const LOCAL_SETTINGS_KEY = 'family-library-settings';
+
+function readLocalSettings() {
+  try {
+    const raw = localStorage.getItem(LOCAL_SETTINGS_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (e) { return {}; }
+}
+
+function writeLocalSettings(patch) {
+  try {
+    localStorage.setItem(LOCAL_SETTINGS_KEY, JSON.stringify(Object.assign(readLocalSettings(), patch)));
+  } catch (e) {}
+}
+
 async function loadSettings() {
   try {
     const settings = await request('/api/settings');
     state.childBirthday = String(settings.childBirthday || '');
     state.childAge = settings.childAge == null || settings.childAge === '' ? null : Number(settings.childAge);
-    $('skBirthday').value = state.childBirthday;
-    updateKidBadge();
   } catch (e) {
-    toast('设置读取失败：' + e.message);
+    const local = readLocalSettings();
+    state.childBirthday = String(local.childBirthday || '');
+    state.childAge = local.childAge == null || local.childAge === '' ? null : Number(local.childAge);
+    if (state.childAge == null && !state.childBirthday) {
+      const cfg = await fetch('data/static-config.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+      if (cfg && cfg.childAge != null) state.childAge = Number(cfg.childAge);
+    }
   }
+  $('skBirthday').value = state.childBirthday;
+  updateKidBadge();
 }
 
 /* 孩子年龄（岁，含小数）：优先用生日算，没填生日则退回旧的 childAge */
@@ -184,17 +208,23 @@ function updateKidBadge() {
 async function saveKidInfo() {
   const v = $('skBirthday').value.trim();
   state.childBirthday = v;
-  try {
-    await request('/api/settings', {
-      method: 'PUT',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ childBirthday: v, childAge: state.childAge })
-    });
-    updateKidBadge();
-    render();
-  } catch (e) {
-    toast('保存失败：' + e.message);
+  const patch = { childBirthday: v, childAge: state.childAge };
+  if (state.readOnly) {
+    writeLocalSettings(patch);
+  } else {
+    try {
+      await request('/api/settings', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(patch)
+      });
+    } catch (e) {
+      toast('保存失败：' + e.message);
+      return;
+    }
   }
+  updateKidBadge();
+  render();
 }
 
 /* ---------- 推荐阅读值（10 分制，一位小数）----------
@@ -261,13 +291,35 @@ function scoreTone(v) {
   return 'low';
 }
 
+/* 静态托管上没有 /api，退回读取打包好的 JSON，并切到只读 */
+function applyReadOnlyUI() {
+  ['addBtn', 'dEdit', 'dDelete', 'dFix'].forEach(function (id) {
+    const el = $(id);
+    if (el) el.hidden = true;
+  });
+  ['skGoogle', 'skShowapi'].forEach(function (id) {
+    const input = $(id);
+    const field = input && input.closest('.field');
+    if (field) field.hidden = true;
+  });
+}
+
 async function loadBooks() {
   try {
     state.books = await request('/api/books?hall=' + HALL);
-    render();
   } catch (e) {
-    toast('读取失败：' + e.message);
+    const res = await fetch('data/children.json', { cache: 'no-cache' }).catch(function () { return null; });
+    if (!res || !res.ok) { toast('读取失败：数据文件无法加载'); return; }
+    try {
+      state.books = await res.json();
+    } catch (e2) {
+      toast('读取失败：数据文件格式异常');
+      return;
+    }
+    state.readOnly = true;
+    applyReadOnlyUI();
   }
+  render();
 }
 
 function inAgeBand(book, band) {
@@ -1035,6 +1087,7 @@ async function openSettings() {
   $('skShowapi').value = '';
   $('skShowapi').placeholder = '粘贴 appKey';
   openOverlay('settingsOverlay');
+  if (state.readOnly) { $('skBirthday').focus(); return; }
   $('skGoogle').focus();
   try {
     const data = await request('/api/keys');
@@ -1050,14 +1103,25 @@ async function openSettings() {
 }
 
 async function saveKeys() {
-  const google = $('skGoogle').value.trim();
-  const showapi = $('skShowapi').value.trim();
+  const google = state.readOnly ? '' : $('skGoogle').value.trim();
+  const showapi = state.readOnly ? '' : $('skShowapi').value.trim();
   const birthday = $('skBirthday').value.trim();
   const body = {};
   if (google) body.googleBooksKey = google;
   if (showapi) body.showapiKey = showapi;
   const birthdayChanged = birthday !== (state.childBirthday || '');
   if (!google && !showapi && !birthdayChanged) { toast('没有改动'); return; }
+
+  if (state.readOnly) {
+    writeLocalSettings({ childBirthday: birthday, childAge: state.childAge });
+    state.childBirthday = birthday;
+    updateKidBadge();
+    render();
+    closeOverlay('settingsOverlay');
+    toast('已保存');
+    return;
+  }
+
   try {
     if (birthdayChanged) {
       await request('/api/settings', {
