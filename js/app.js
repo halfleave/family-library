@@ -227,67 +227,113 @@ async function saveKidInfo() {
   render();
 }
 
-/* ---------- 推荐阅读值（10 分制，一位小数）----------
- * 年龄匹配 50% + 口碑 45% + 系列连读 5%
- * 口碑 = 豆瓣评分（按评价人数做贝叶斯收缩）；估计值置信度更低，收缩更狠
+/* ---------- 适龄度（唯一分数，10 分制一位小数）----------
+ * 只回答一个问题：孩子此刻读这本书合不合适。
+ * 每本先按理解难度折算「实际起始月龄」：
+ *   D1 图为主/互动 −6 月 · D2 短句配图 0 · D3 完整故事 +6 月
+ *   D4 长故事或需背景 +12 月 · D5 知识密度高 +18 月
+ * 再看孩子现在离这个起点有多远。
+ * 豆瓣评分不进这个分数：它衡量「书好不好」，和「现在适不适合」是两回事，
+ * 只用来在同一档里排先后、以及在卡片上给个参照。
  */
+const DIFF_OFFSET = { 1: -6, 2: 0, 3: 6, 4: 12, 5: 18 };
+const DIFF_LABEL = { 1: '图为主', 2: '短句配图', 3: '完整故事', 4: '需背景', 5: '知识密集' };
 const REP_PRIOR = 8.2;
+
+function diffOf(book) {
+  const d = Number(book.difficulty);
+  return d >= 1 && d <= 5 ? d : 3;
+}
+
+/* 这本书真正能开始听懂的月龄：标签下限 + 难度折算 */
+function startMonths(book) {
+  if (book.ageMin == null) return null;
+  return book.ageMin * 12 + DIFF_OFFSET[diffOf(book)];
+}
+
+/* 分组用的四段起读月龄（单位：月） */
+const START_BANDS = [
+  { until: 36, title: '起读 3 岁以下' },
+  { until: 48, title: '起读 3–4 岁' },
+  { until: 60, title: '起读 4–5 岁' },
+  { until: 999, title: '起读 5 岁以上' }
+];
 
 function ageScore(book) {
   const age = kidAge();
   if (age == null || book.ageMin == null) return null;
-  const lo = book.ageMin;
-  const hi = book.ageMax == null ? book.ageMin : book.ageMax;
-  const w = hi - lo;
+  const loM = book.ageMin * 12 + DIFF_OFFSET[diffOf(book)];
+  const hiM = book.ageMax != null ? book.ageMax * 12 : loM + 48;
+  const ageM = age * 12;
   let s;
-  if (age < lo) {
-    s = 9.5 - 2.5 * (lo - age);          // 还没到：每超前 1 岁扣 2.5
-  } else if (age > hi) {
-    s = 9.0 - 2.0 * (age - hi);          // 已经过了
+  if (ageM < loM) {
+    const gap = (loM - ageM) / 12;              // 还差几年
+    s = gap <= 2
+      ? 9.5 - 2.8 * gap
+      : 9.5 - 5.6 - 1.2 * (gap - 2);            // 差得越远，边际惩罚放缓，避免一片 0
+  } else if (ageM > hiM) {
+    s = 8.5 - 0.5 * ((ageM - hiM) / 12);        // 超龄只是相关性下降，轻罚
   } else {
-    const p = (age - lo) / Math.max(w, 0.001);
-    s = 10 - 1.2 * p;                    // 区间内：越靠上限略降
+    const p = hiM > loM ? (ageM - loM) / (hiM - loM) : 0;
+    s = 9.5 - 1.0 * p;                          // 区间内 9.5 起，越靠上限越低
   }
-  const wide = w >= 7 ? 0.90 : w >= 5 ? 0.95 : 1;  // 标注过宽 = 定位模糊
-  return Math.max(1, Math.min(10, s * wide));
+  return Math.max(0, Math.min(10, s));
 }
 
-function repScore(book) {
-  const r = book.rating == null || book.rating === '' ? null : Number(book.rating);
-  if (r == null || isNaN(r)) return { score: 6, raw: null, count: 0, est: false };
-  const est = book.ratingSource !== 'douban';
-  const n = Math.max(0, Number(book.ratingCount) || 0);
-  const M = est ? 30 : 50;               // 估计值的先验权重相当于 30 人
-  const shrunk = (r * n + REP_PRIOR * M) / (n + M);
-  return {
-    score: Math.max(0, Math.min(10, (shrunk - 6.0) / 3.6 * 10)),
-    raw: r, count: n, est: est, shrunk: shrunk
-  };
+/* 豆瓣：只认真实抓到的评分，早期估的一律当作没有 */
+function doubanOf(book) {
+  if (book.ratingSource !== 'douban') return null;
+  const r = Number(book.rating);
+  if (!r || isNaN(r)) return null;
+  return { score: r, count: Math.max(0, Number(book.ratingCount) || 0) };
 }
 
-/* 单本推荐值 */
+/* 卡片上只显示样本够的：几十个人打出来的分不写出来，免得误导 */
+const DOUBAN_SHOW_MIN = 100;
+
+function doubanShow(book) {
+  const d = doubanOf(book);
+  return d && d.count >= DOUBAN_SHOW_MIN ? d : null;
+}
+
+/* 信度分：评价人数越少越往 8.2 拉，避免「12 人打 9.5」冲到最前 */
+function doubanWeighted(book) {
+  const d = doubanOf(book);
+  if (!d) return null;
+  const M = 40;
+  return (d.score * d.count + REP_PRIOR * M) / (d.count + M);
+}
+
+/* 「公认经典」只认样本够大的：8.5 分以上且 100 人以上评过。
+ * 它不参与打分，只决定同一档里先读哪本。 */
+const CLASSIC_MIN_COUNT = 100;
+const CLASSIC_MIN_SCORE = 8.5;
+
+function classicOf(book) {
+  const d = doubanOf(book);
+  if (!d) return null;
+  if (d.count < CLASSIC_MIN_COUNT || d.score < CLASSIC_MIN_SCORE) return null;
+  return d.score;
+}
+
+/* 单本适龄度 */
 function bookScore(book) {
   const a = ageScore(book);
-  const rep = repScore(book);
-  const seriesCount = book.series ? state.books.filter(function (b) { return b.series === book.series; }).length : 1;
-  const ser = Math.max(5, Math.min(10, 5 + 1.5 * (seriesCount - 1)));
-  if (a == null) {
-    // 没设年龄：只按口碑算，不硬凑年龄分
-    return Math.round((rep.score * 0.9 + ser * 0.1) * 10) / 10;
-  }
-  return Math.round((a * 0.50 + rep.score * 0.45 + ser * 0.05) * 10) / 10;
+  return a == null ? null : Math.round(a * 10) / 10;
 }
 
-/* 系列推荐值 = 系列内平均 */
+/* 系列适龄度 = 系列内平均 */
 function seriesScore(books) {
-  if (!books.length) return 0;
-  const sum = books.reduce(function (s, b) { return s + bookScore(b); }, 0);
-  return Math.round(sum / books.length * 10) / 10;
+  const vals = books.map(bookScore).filter(function (v) { return v != null; });
+  if (!vals.length) return null;
+  const sum = vals.reduce(function (s, v) { return s + v; }, 0);
+  return Math.round(sum / vals.length * 10) / 10;
 }
 
 function scoreTone(v) {
-  if (v >= 8.5) return 'high';
-  if (v >= 7) return 'mid';
+  if (v == null) return 'low';
+  if (v >= 9) return 'high';
+  if (v >= 8) return 'mid';
   return 'low';
 }
 
@@ -324,12 +370,10 @@ async function loadBooks() {
 
 function inAgeBand(book, band) {
   if (!band) return true;
-  if (book.ageMin == null) return false;
-  const lo = Number(band.split('-')[0]);
-  const hi = Number(band.split('-')[1]);
-  const bLo = book.ageMin;
-  const bHi = book.ageMax == null ? book.ageMin : book.ageMax;
-  return bHi >= lo && bLo <= hi;
+  const m = startMonths(book);
+  if (m == null) return false;
+  const p = band.split('-');
+  return m >= Number(p[0]) && m < Number(p[1]);
 }
 
 function visibleBooks() {
@@ -430,18 +474,23 @@ function exportMD() {
   const lines = ['# 家庭书房 · 儿童馆书单', '', head.join(' · '), ''];
 
   groupByAge(state.books).forEach(function (g) {
-    const books = g.books.slice().sort(function (a, b) { return bookScore(b) - bookScore(a); });
+    const books = g.books.slice().sort(function (a, b) {
+      return (bookScore(b) == null ? -1 : bookScore(b)) - (bookScore(a) == null ? -1 : bookScore(a));
+    });
     lines.push('## ' + (g.title || '未标年龄') + '（' + books.length + ' 本）');
     lines.push('');
-    lines.push('| 书名 | 著者 | 出版社 | 出版年 | 推荐值 | 系列 |');
-    lines.push('| --- | --- | --- | --- | --- | --- |');
+    lines.push('| 书名 | 著者 | 出版社 | 出版年 | 适龄度 | 豆瓣 | 系列 |');
+    lines.push('| --- | --- | --- | --- | --- | --- | --- |');
     books.forEach(function (b) {
+      const s = bookScore(b);
+      const db = doubanOf(b);
       lines.push('| ' + [
         mdCell(b.title),
         mdCell((b.authors || []).join('、')),
         mdCell(b.publisher),
         mdCell(b.year),
-        bookScore(b).toFixed(1),
+        s == null ? '—' : s.toFixed(1),
+        db ? db.score.toFixed(1) : '—',
         mdCell(b.series)
       ].join(' | ') + ' |');
     });
@@ -491,7 +540,7 @@ function render() {
         '<div class="series-head-text">' +
           '<h2 class="series-title">' + esc(state.seriesView) + '</h2>' +
           '<div class="series-meta">' + inSeries.length + ' 本' +
-            (first.ageText ? ' · ' + esc(first.ageText) : '') + '</div>' +
+            (first.ageMin != null ? ' · 起读 ' + esc(startAgeLabel(first)) : '') + '</div>' +
         '</div></div>' +
         '<div class="grid">' + inSeries.map(function (b) {
           return bookCardHTML(b, bookScore(b));
@@ -511,7 +560,7 @@ function render() {
     return;
   }
 
-  // 按年龄段切块；组内按推荐值排（系列卡与单本混排在同一组里）
+  // 按起读月龄切四段；组内先经典后易上手（系列卡与单本混排在同一组里）
   const groups = groupByAge(filtered);
   const ordered = [];
 
@@ -532,27 +581,22 @@ function render() {
   state.viewIds = ordered;
 }
 
+/* 按「这本书几岁能开始听懂」切四段。
+ * 出版社标的「3–6 岁」跨了三年，81 本共用，按字面分组会切出 12 个碎组；
+ * 折算成起读月龄之后，分段与分数单调对应，第一屏也不空。
+ */
 function groupByAge(list) {
-  const map = new Map();
-  list.forEach(function (b) {
-    const key = b.ageText || '未标年龄';
-    if (!map.has(key)) map.set(key, []);
-    map.get(key).push(b);
+  const buckets = START_BANDS.map(function (b) { return { title: b.title, books: [] }; });
+  const unknown = [];
+  list.forEach(function (book) {
+    const m = startMonths(book);
+    if (m == null) { unknown.push(book); return; }
+    const i = START_BANDS.findIndex(function (b) { return m < b.until; });
+    buckets[i < 0 ? buckets.length - 1 : i].books.push(book);
   });
-  return Array.from(map.entries()).map(function (entry) {
-    return {
-      title: entry[0],
-      books: entry[1],
-      min: Math.min.apply(null, entry[1].map(function (b) {
-        return b.ageMin == null ? 99 : b.ageMin;
-      })),
-      max: Math.max.apply(null, entry[1].map(function (b) {
-        return b.ageMax == null ? 0 : b.ageMax;
-      }))
-    };
-  }).sort(function (a, b) {
-    return a.min - b.min || a.max - b.max || b.books.length - a.books.length;
-  });
+  const out = buckets.filter(function (g) { return g.books.length; });
+  if (unknown.length) out.push({ title: '未标年龄', books: unknown });
+  return out;
 }
 
 /* 把书单折叠成"条目"：多本系列 = 一个系列条目，其余单本各成一个条目
@@ -574,8 +618,29 @@ function buildEntries(list) {
     if (arr && arr.length > 1) return;
     entries.push({ type: 'book', name: b.title, books: [b], score: bookScore(b) });
   });
+
+  entries.forEach(function (e) {
+    // 系列取「有豆瓣分的那些本」的信度均值，单本取自身（仅用于展示）
+    const w = e.books.map(doubanWeighted).filter(function (v) { return v != null; });
+    e.douban = w.length ? Math.round(w.reduce(function (s, v) { return s + v; }, 0) / w.length * 10) / 10 : null;
+    // 同档内排序用的「经典」标记：样本够大的高分之书
+    const c = e.books.map(classicOf).filter(function (v) { return v != null; });
+    e.classic = c.length ? Math.round(c.reduce(function (s, v) { return s + v; }, 0) / c.length * 10) / 10 : null;
+    // 难度：系列取最高（整套里最难的那本决定能不能一起读）
+    e.diff = Math.max.apply(null, e.books.map(diffOf));
+  });
+
+  /* 顺序 = 适龄度分档 → 同档内大众验证过的经典在前 → 再按难度由易到难 → 书名 */
   entries.sort(function (a, b) {
-    return b.score - a.score || String(a.name).localeCompare(String(b.name), 'zh-Hans-CN');
+    const sa = a.score == null ? -1 : a.score;
+    const sb = b.score == null ? -1 : b.score;
+    if (sa !== sb) return sb - sa;
+
+    if ((a.classic != null) !== (b.classic != null)) return a.classic != null ? -1 : 1;
+    if (a.classic != null && b.classic != null && a.classic !== b.classic) return b.classic - a.classic;
+
+    if (a.diff !== b.diff) return a.diff - b.diff;
+    return String(a.name).localeCompare(String(b.name), 'zh-Hans-CN');
   });
   return entries;
 }
@@ -597,7 +662,12 @@ function seriesCardHTML(name, books, score) {
   });
   const chips = [];
   if (cats.length === 1) chips.push('<span class="chip">' + esc(cats[0]) + '</span>');
-  if (first.ageText) chips.push('<span class="chip">' + esc(first.ageText) + '</span>');
+  if (first.ageMin != null) chips.push('<span class="chip">起读 ' + esc(startAgeLabel(first)) + '</span>');
+  const dbs = books.map(doubanShow).filter(Boolean);
+  if (dbs.length) {
+    const avg = dbs.reduce(function (s, x) { return s + x.score; }, 0) / dbs.length;
+    chips.push('<span class="chip chip-douban">豆瓣 ' + avg.toFixed(1) + '</span>');
+  }
   return '<article class="card series-card" data-series="' + esc(name) + '">' +
     '<div class="cover">' + coverInner + scoreBadge(score) +
       '<span class="series-badge">' + books.length + ' 本</span>' +
@@ -617,7 +687,9 @@ function bookCardHTML(book, score) {
     chips.push('<span class="chip chip-new">新</span>');
   }
   if (book.category) chips.push('<span class="chip">' + esc(book.category) + '</span>');
-  if (book.ageText) chips.push('<span class="chip">' + esc(book.ageText) + '</span>');
+  if (book.ageMin != null) chips.push('<span class="chip">起读 ' + esc(startAgeLabel(book)) + '</span>');
+  const db = doubanShow(book);
+  if (db) chips.push('<span class="chip chip-douban">豆瓣 ' + db.score.toFixed(1) + '</span>');
 
   const sub = [];
   if (book.series && !state.seriesView) sub.push('<div class="card-sub">' + esc(book.series) + '</div>');
@@ -741,22 +813,53 @@ function renderAgeBar(book) {
   lvEl.className = 'd-age-lv';
 }
 
+/* 难度折算后的起始月龄，用于详情页解释「为什么是这个分」 */
+function startAgeLabel(book) {
+  if (book.ageMin == null) return '—';
+  const m = book.ageMin * 12 + DIFF_OFFSET[diffOf(book)];
+  const y = Math.floor(m / 12);
+  const mo = m % 12;
+  return y + '岁' + (mo ? mo + '个月' : '');
+}
+
+/* 孩子现在离这本书的起点还差多久——比分数更直白 */
+function gapLabel(book) {
+  const age = kidAge();
+  if (age == null || book.ageMin == null) return '';
+  const loM = book.ageMin * 12 + DIFF_OFFSET[diffOf(book)];
+  const hiM = book.ageMax != null ? book.ageMax * 12 : loM + 48;
+  const ageM = Math.round(age * 12);
+  const fmt = function (m) {
+    if (m >= 12) {
+      const y = Math.floor(m / 12);
+      const mo = m % 12;
+      return y + ' 年' + (mo ? mo + ' 个月' : '');
+    }
+    return m + ' 个月';
+  };
+  if (ageM < loM) return '还差 ' + fmt(loM - ageM);
+  if (ageM > hiM) return '已超 ' + fmt(ageM - hiM);
+  return '正合适';
+}
+
 function renderScore(book) {
   const box = $('dScore');
   if (!box) return;
   box.hidden = false;
   const total = bookScore(book);
-  const a = ageScore(book);
-  const rep = repScore(book);
   const num = $('dScoreNum');
-  num.textContent = total.toFixed(1);
+  num.textContent = total == null ? '—' : total.toFixed(1);
   num.className = 'd-score-num ' + scoreTone(total);
 
-  const parts = [];
-  parts.push(['年龄匹配', a == null ? '—' : a.toFixed(1)]);
-  if (rep.raw == null) parts.push(['口碑', '暂无']);
-  else if (rep.est) parts.push(['口碑', rep.raw.toFixed(1) + ' 估']);
-  else parts.push(['口碑', rep.raw.toFixed(1) + ' · ' + rep.count + '人']);
+  const d = diffOf(book);
+  const db = doubanOf(book);
+  const parts = [
+    ['难度', 'D' + d + ' ' + DIFF_LABEL[d]],
+    ['起读', startAgeLabel(book) + ' · ' + gapLabel(book)],
+    ['豆瓣', db
+      ? db.score.toFixed(1) + ' · ' + db.count + '人' + (db.count < DOUBAN_SHOW_MIN ? '（样本少）' : '')
+      : '暂无']
+  ];
   $('dScoreParts').innerHTML = parts.map(function (p) {
     return '<div class="d-score-part"><span>' + esc(p[0]) + '</span><b>' + esc(p[1]) + '</b></div>';
   }).join('');
@@ -836,6 +939,7 @@ function openForm(book) {
   $('fSeries').value = book ? book.series || '' : '';
   $('fCategory').value = book ? book.category || '' : '';
   $('fAge').value = book ? book.ageText || '' : '';
+  $('fDiff').value = String(book && book.difficulty ? book.difficulty : 3);
   $('fTags').value = book && book.tags ? book.tags.join('、') : '';
   $('fOriginalTitle').value = book ? book.originalTitle || '' : '';
   $('fCover').value = book ? book.cover || '' : '';
@@ -985,6 +1089,7 @@ $('bookForm').addEventListener('submit', async function (e) {
   book.ageMin = age.ageMin;
   book.ageMax = age.ageMax;
   book.tags = $('fTags').value.split(/[、,，]/).map(function (t) { return t.trim(); }).filter(Boolean);
+  book.difficulty = Number($('fDiff').value) || 3;
   if (!book.title) { toast('请填写书名'); return; }
   const prev = id ? findBook(id) : null;
   if (prev && prev.addedAt) book.addedAt = prev.addedAt;

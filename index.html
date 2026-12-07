@@ -52,11 +52,10 @@
       <select id="categoryFilter" class="tb-select" aria-label="分类筛选"><option value="">全部分类</option></select>
       <select id="ageFilter" class="tb-select" aria-label="年龄筛选">
         <option value="">全部年龄</option>
-        <option value="0-3">3 岁以下</option>
-        <option value="3-4">3–4 岁</option>
-        <option value="4-6">4–6 岁</option>
-        <option value="6-9">6–9 岁</option>
-        <option value="9-12">9 岁以上</option>
+        <option value="0-36">3 岁以下</option>
+        <option value="36-48">3–4 岁</option>
+        <option value="48-60">4–5 岁</option>
+        <option value="60-999">5 岁以上</option>
       </select>
       <span class="count" id="count"></span>
     </section>
@@ -111,7 +110,7 @@
         <div class="d-score" id="dScore" hidden>
           <div class="d-score-main">
             <span class="d-score-num" id="dScoreNum"></span>
-            <span class="d-score-label">推荐阅读值</span>
+            <span class="d-score-label">适龄度</span>
           </div>
           <div class="d-score-parts" id="dScoreParts"></div>
         </div>
@@ -209,6 +208,16 @@
             <div class="field full" id="ageField">
               <label for="fAge">适读年龄</label>
               <input id="fAge" maxlength="20" autocomplete="off" placeholder="如 3–6 岁">
+            </div>
+            <div class="field full" id="diffField">
+              <label for="fDiff">阅读难度</label>
+              <select id="fDiff">
+                <option value="1">D1 图为主 / 互动</option>
+                <option value="2">D2 短句配图</option>
+                <option value="3">D3 完整故事</option>
+                <option value="4">D4 长故事 / 需背景</option>
+                <option value="5">D5 知识密集</option>
+              </select>
             </div>
             <div class="field full" id="tagsField">
               <label for="fTags">标签</label>
