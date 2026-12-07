@@ -251,12 +251,14 @@ function startMonths(book) {
   return book.ageMin * 12 + DIFF_OFFSET[diffOf(book)];
 }
 
-/* 分组用的四段起读月龄（单位：月） */
+/* 分组用的起读月龄分段（单位：月） */
 const START_BANDS = [
-  { until: 36, title: '起读 3 岁以下' },
-  { until: 48, title: '起读 3–4 岁' },
-  { until: 60, title: '起读 4–5 岁' },
-  { until: 999, title: '起读 5 岁以上' }
+  { until: 36, title: '3 岁以下' },
+  { until: 48, title: '3 岁' },
+  { until: 60, title: '4 岁' },
+  { until: 72, title: '5 岁' },
+  { until: 84, title: '6 岁' },
+  { until: 999, title: '6 岁以上' }
 ];
 
 function ageScore(book) {
