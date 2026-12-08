@@ -713,12 +713,8 @@ function bookCardHTML(book, score) {
     ? String(book.title).slice(state.seriesView.length + 1)
     : book.title;
 
-  return '<article class="card' + (seriesTag ? ' has-series' : '') + '" data-id="' + esc(book.id) + '">' +
+  return '<article class="card" data-id="' + esc(book.id) + '">' +
     '<div class="cover">' + coverHTML(book) + scoreBadge(score) + seriesTag + '</div>' +
-    '<div class="card-actions">' +
-      '<button class="icon-btn" data-act="edit" title="编辑" aria-label="编辑"><svg viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16v4z"/></svg></button>' +
-      '<button class="icon-btn" data-act="delete" title="删除" aria-label="删除"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>' +
-    '</div>' +
     '<div class="card-body">' +
       '<div class="card-title" title="' + esc(book.title) + '">' + esc(shown) + '</div>' +
       '<div class="card-author">' + esc(creatorShort(book) || '佚名') + '</div>' +
@@ -1093,13 +1089,6 @@ $('list').addEventListener('click', function (e) {
   }
   const card = e.target.closest('.card');
   if (!card) return;
-  const action = e.target.closest('[data-act]');
-  if (action) {
-    e.stopPropagation();
-    if (action.dataset.act === 'edit') openForm(findBook(card.dataset.id));
-    if (action.dataset.act === 'delete') askDelete(card.dataset.id);
-    return;
-  }
   if (card.dataset.series) {
     state.savedScroll = window.scrollY;
     state.seriesView = card.dataset.series;
