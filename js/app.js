@@ -672,7 +672,7 @@ function seriesCardHTML(name, books, score) {
   }
   return '<article class="card series-card" data-series="' + esc(name) + '">' +
     '<div class="cover">' + coverInner + scoreBadge(score) +
-      '<span class="series-badge">' + books.length + ' 本</span>' +
+      '<span class="series-tag" title="' + esc(name) + ' · ' + books.length + ' 本">系列</span>' +
     '</div>' +
     '<div class="card-body">' +
       '<div class="card-title" title="' + esc(name) + '">' + esc(name) + '</div>' +
@@ -694,19 +694,27 @@ function bookCardHTML(book, score) {
   if (db) chips.push('<span class="chip chip-douban">豆瓣 ' + db.score.toFixed(1) + '</span>');
 
   const sub = [];
-  if (book.series && !state.seriesView) sub.push('<div class="card-sub">' + esc(book.series) + '</div>');
   if ((book.tags || []).length) {
     sub.push('<div class="card-tags">' + book.tags.slice(0, 2).map(function (t) {
       return '<span class="tag">' + esc(t) + '</span>';
     }).join('') + '</div>');
   }
 
+  // 系列名与书名重复（如"猜猜我有多爱你"整本即系列名）时不再贴标签，避免复读
+  const showSeries = book.series && !state.seriesView &&
+    book.series !== book.title &&
+    String(book.title).indexOf(book.series + '·') !== 0;
+
+  const seriesTag = showSeries
+    ? '<span class="series-tag" title="' + esc(book.series) + '">系列</span>'
+    : '';
+
   const shown = state.seriesView && String(book.title).indexOf(state.seriesView + '·') === 0
     ? String(book.title).slice(state.seriesView.length + 1)
     : book.title;
 
-  return '<article class="card" data-id="' + esc(book.id) + '">' +
-    '<div class="cover">' + coverHTML(book) + scoreBadge(score) + '</div>' +
+  return '<article class="card' + (seriesTag ? ' has-series' : '') + '" data-id="' + esc(book.id) + '">' +
+    '<div class="cover">' + coverHTML(book) + scoreBadge(score) + seriesTag + '</div>' +
     '<div class="card-actions">' +
       '<button class="icon-btn" data-act="edit" title="编辑" aria-label="编辑"><svg viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16v4z"/></svg></button>' +
       '<button class="icon-btn" data-act="delete" title="删除" aria-label="删除"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>' +

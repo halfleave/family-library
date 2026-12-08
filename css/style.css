@@ -125,6 +125,8 @@ select {
   overflow-wrap: anywhere; word-break: break-word;
 }
 .card-actions { position: absolute; top: 9px; right: 9px; display: flex; gap: 6px; opacity: 0; transition: opacity .18s ease; }
+/* 有系列标签时按钮让到标签下方，避免压住标签 */
+.card.has-series .card-actions { top: 40px; }
 .card:hover .card-actions, .card-actions:focus-within { opacity: 1; }
 .icon-btn {
   width: 29px; height: 29px; display: grid; place-items: center; border: 0; border-radius: 8px;
@@ -155,10 +157,13 @@ select {
 .age-title { font-size: 15px; font-weight: 600; letter-spacing: .3px; }
 .age-count { font-size: 12px; color: var(--muted); }
 
-.series-badge {
-  position: absolute; left: 9px; bottom: 9px; padding: 3px 9px; border-radius: 999px;
-  background: rgba(38, 34, 30, .62); color: #fff; font-size: 11px; letter-spacing: .2px;
-  backdrop-filter: blur(4px);
+.series-tag {
+  position: absolute; top: 9px; right: 9px; max-width: calc(100% - 62px);
+  padding: 3px 9px; border-radius: 7px;
+  background: var(--accent); color: #fff;
+  font-size: 11px; font-weight: 500; letter-spacing: .2px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  box-shadow: 0 2px 8px rgba(60, 50, 40, .18);
 }
 .series-card .card-title { color: var(--accent); }
 
