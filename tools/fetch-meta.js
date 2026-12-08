@@ -37,9 +37,10 @@ const COVERS = path.join(ROOT, 'covers');
 
 const MOBILE_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1';
 const DESKTOP_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
-const DELAY = 2500;
-const BLOCK_WAIT = 90000;   // 被限流后等待时长
-const MAX_BLOCK_WAIT = 3;   // 连续被挡超过这个次数就收工，保留已抓到的
+const DELAY = parseInt(process.env.DELAY || '2500', 10);
+const BLOCK_WAIT = parseInt(process.env.BLOCK_WAIT || '90000', 10);   // 被限流后等待时长（BLOCK_WAIT=0 即不等待直接跳过）
+const MAX_BLOCK_WAIT = parseInt(process.env.MAX_BLOCK_WAIT || '3', 10);   // 连续被挡超过这个次数就收工，保留已抓到的
+const BLOCK_SKIP = process.env.BLOCK_SKIP === '1';   // 快速模式：被限流不等待、不重试，直接跳过这本
 
 const argv = process.argv.slice(2);
 const flag = (n) => argv.includes('--' + n);
@@ -50,6 +51,7 @@ const opt = (n, d) => {
 const WRITE = flag('write');
 const FORCE = flag('force');
 const OFFLINE = flag('offline');
+const COVERS_ONLY = flag('covers');   // 只补封面，其它字段一律不写
 const LIMIT = parseInt(opt('limit', '0'), 10) || 0;
 const ONLY = (opt('only', '') || '').split(',').map((s) => s.trim()).filter(Boolean);
 
@@ -247,6 +249,32 @@ function pickField(html, label) {
   return m ? m[1].replace(/&nbsp;/g, ' ').trim() : '';
 }
 
+// 按 ISBN 直达：一次请求拿到确切的版本（封面最可靠）
+async function fetchSubjectByIsbn(isbn) {
+  const clean = String(isbn || '').replace(/[^0-9Xx]/g, '');
+  if (!clean) return null;
+  const ck = cachePath('isbn', clean + '.html');
+  let html;
+  if (!FORCE && fs.existsSync(ck)) {
+    html = fs.readFileSync(ck, 'utf8');
+  } else {
+    if (OFFLINE) return null;
+    try {
+      const res = await fetch('https://book.douban.com/isbn/' + clean + '/', {
+        headers: { 'User-Agent': DESKTOP_UA, 'Accept-Language': 'zh-CN,zh;q=0.9', Referer: 'https://book.douban.com/' },
+        redirect: 'follow',
+      });
+      if (res.status !== 200) { await sleep(DELAY); return null; }
+      html = await res.text();
+      ensureDir(path.dirname(ck));
+      fs.writeFileSync(ck, html);
+      await sleep(DELAY);
+    } catch (e) { return null; }
+  }
+  const d = parseSubject(html);
+  return d && !d.error ? d : null;
+}
+
 function parseSubject(html) {
   if (/sec\.douban\.com|异常请求|禁止访问/.test(html)) return { error: '被豆瓣拦截' };
   let publisher = pickField(html, '出版社');
@@ -311,6 +339,23 @@ async function processBook(book) {
   };
 
   const stripP = (s) => String(s).replace(/[！？!?、·・:：,，.。“”"'‘’（）()]/g, '').trim();
+
+  // 只补封面时优先走 ISBN：一次请求、版本确定，最省配额
+  if (COVERS_ONLY && book.isbn) {
+    const byIsbn = await fetchSubjectByIsbn(book.isbn);
+    if (byIsbn && byIsbn.coverUrl) {
+      const cv = await downloadCover(byIsbn.coverUrl, book.id);
+      if (cv.file) {
+        out.status = 'ok';
+        out.reason = '按 ISBN 直取';
+        out.fields = { cover: cv.file };
+        out.coverBytes = cv.bytes || 0;
+        return out;
+      }
+    }
+  }
+
+
   const raw = [book.title];
   if (String(book.title).includes('·')) {
     const tail = String(book.title).split('·').pop().trim();
@@ -379,11 +424,14 @@ async function processBook(book) {
 
   let chosen = null;
   let chosenDetail = null;
+  let loosePub = '';
   for (const c of viable) {
     const d = await fetchSubject(c.id);
     if (d.error) continue;
     const p = pubScore(book.publisher, d.publisher);
-    if (p !== null && p < 0.6) {
+    // 只补封面时放宽：书名高度吻合就收（封面是给人看的，认得出是哪本就够）
+    const loose = COVERS_ONLY && c.t >= 0.88;
+    if (p !== null && p < 0.6 && !loose) {
       // 记下「书名对得上但出版社不符」的最优条目，供人工判断
       if (!out.near) {
         out.near = {
@@ -402,6 +450,7 @@ async function processBook(book) {
     }
     chosen = c;
     chosenDetail = d;
+    if (p !== null && p < 0.6) loosePub = d.publisher || '';
     break;
   }
 
@@ -432,6 +481,7 @@ async function processBook(book) {
   }
 
   const solid = ['publisher', 'summary', 'cover'].filter((f) => out.fields[f]);
+  if (loosePub) out.reason = '出版社是「' + loosePub + '」，只按书名取了封面';
   if (!solid.length) {
     out.status = 'sparse';
     out.reason = '豆瓣条目没填出版社/简介/封面，只拿到 ISBN' + (out.fields.year ? '/年份' : '');
@@ -447,8 +497,13 @@ async function main() {
   if (!Array.isArray(books)) books = books.books;
   let todo = books;
   if (ONLY.length) todo = todo.filter((b) => ONLY.includes(b.id));
-  // 默认跳过已经补齐的书（ISBN+封面+简介都有），避免重复消耗豆瓣请求
-  if (!flag('all')) {
+  if (COVERS_ONLY) {
+    // 只补封面：挑出「字段为空」或「文件已丢失」的
+    const before = todo.length;
+    todo = todo.filter((b) => !(b.cover && fs.existsSync(path.join(ROOT, b.cover))));
+    if (before !== todo.length) console.log('已有封面，跳过 ' + (before - todo.length) + ' 本');
+  } else if (!flag('all')) {
+    // 默认跳过已经补齐的书（ISBN+封面+简介都有），避免重复消耗豆瓣请求
     const before = todo.length;
     todo = todo.filter((b) => !(b.isbn && b.cover && b.summary));
     if (before !== todo.length) console.log('跳过已补齐 ' + (before - todo.length) + ' 本（加 --all 可重抓）');
@@ -458,6 +513,35 @@ async function main() {
   ensureDir(CACHE);
   console.log('准备处理 ' + todo.length + ' 本' + (WRITE ? '（将写入）' : '（仅预览）'));
   console.log('');
+
+  // 逐本落盘：中途被打断也不丢已抓到的封面
+  const FILLABLE = COVERS_ONLY
+    ? ['cover']
+    : ['isbn', 'publisher', 'year', 'summary', 'originalTitle', 'cover'];
+  let touched = 0, filled = 0;
+  let backupPath = '';
+  if (WRITE) {
+    const backupDir = path.join(ROOT, 'backup');
+    ensureDir(backupDir);
+    const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
+    backupPath = path.join(backupDir, 'children-before-fetch-' + stamp + '.json');
+    fs.copyFileSync(DATA, backupPath);
+  }
+  const applyResult = (r) => {
+    if (r.status !== 'ok' || !r.fields) return;
+    const book = books.find((x) => x.id === r.id);
+    if (!book) return;
+    let hit = false;
+    for (const f of FILLABLE) {
+      const v = r.fields[f];
+      if (!v) continue;
+      const cur = book[f];
+      const empty = Array.isArray(cur) ? !cur.length : !String(cur || '').trim();
+      if (empty) { book[f] = v; filled++; hit = true; }
+    }
+    if (hit) touched++;
+    fs.writeFileSync(DATA, JSON.stringify(books, null, 2));
+  };
 
   const results = [];
   let blockStreak = 0;
@@ -473,7 +557,9 @@ async function main() {
     // 被限流：等待后重试；连续多次不行就收工，已抓到的照样落盘
     if (r.status === 'blocked') {
       blockStreak++;
-      if (blockStreak <= MAX_BLOCK_WAIT) {
+      if (BLOCK_SKIP) {
+        // 快速模式：不等待，记一笔接着下一本
+      } else if (blockStreak <= MAX_BLOCK_WAIT) {
         console.log('  ⏸ 豆瓣限流，等 ' + Math.round(BLOCK_WAIT / 1000) + ' 秒后重试（第 ' + blockStreak + ' 次）');
         await sleep(BLOCK_WAIT);
         try {
@@ -501,6 +587,7 @@ async function main() {
 
     // 每本都落盘，中途被打断也不丢进度
     fs.writeFileSync(RESULT, JSON.stringify({ generatedAt: new Date().toISOString(), results }, null, 1));
+    if (WRITE) applyResult(r);
   }
 
   fs.writeFileSync(RESULT, JSON.stringify({ generatedAt: new Date().toISOString(), results }, null, 1));
@@ -515,30 +602,8 @@ async function main() {
     return;
   }
 
-  const backupDir = path.join(ROOT, 'backup');
-  ensureDir(backupDir);
-  const stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
-  fs.copyFileSync(DATA, path.join(backupDir, 'children-before-fetch-' + stamp + '.json'));
-
-  const FILLABLE = ['isbn', 'publisher', 'year', 'summary', 'originalTitle', 'cover'];
-  let touched = 0, filled = 0;
-  for (const r of results) {
-    if (r.status !== 'ok' || !r.fields) continue;
-    const book = books.find((x) => x.id === r.id);
-    if (!book) continue;
-    let hit = false;
-    for (const f of FILLABLE) {
-      const v = r.fields[f];
-      if (!v) continue;
-      const cur = book[f];
-      const empty = Array.isArray(cur) ? !cur.length : !String(cur || '').trim();
-      if (empty) { book[f] = v; filled++; hit = true; }
-    }
-    if (hit) touched++;
-  }
-  fs.writeFileSync(DATA, JSON.stringify(books, null, 2));
-  console.log('写入：' + touched + ' 本、' + filled + ' 个字段（只填空）');
-  console.log('备份：backup/children-before-fetch-' + stamp + '.json');
+  console.log('写入：' + touched + ' 本、' + filled + ' 个字段（只填空，逐本已落盘）');
+  if (backupPath) console.log('备份：' + path.relative(ROOT, backupPath));
 }
 
 main().catch((e) => { console.error('✗ ' + e.message); process.exit(1); });
