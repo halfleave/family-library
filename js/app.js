@@ -665,11 +665,6 @@ function seriesCardHTML(name, books, score) {
   const chips = [];
   if (cats.length === 1) chips.push('<span class="chip">' + esc(cats[0]) + '</span>');
   if (first.ageMin != null) chips.push('<span class="chip">起读 ' + esc(startAgeLabel(first)) + '</span>');
-  const dbs = books.map(doubanShow).filter(Boolean);
-  if (dbs.length) {
-    const avg = dbs.reduce(function (s, x) { return s + x.score; }, 0) / dbs.length;
-    chips.push('<span class="chip chip-douban">豆瓣 ' + avg.toFixed(1) + '</span>');
-  }
   return '<article class="card series-card" data-series="' + esc(name) + '">' +
     '<div class="cover">' + coverInner + scoreBadge(score) +
       '<span class="series-tag" title="' + esc(name) + ' · ' + books.length + ' 本">系列</span>' +
@@ -690,15 +685,6 @@ function bookCardHTML(book, score) {
   }
   if (book.category) chips.push('<span class="chip">' + esc(book.category) + '</span>');
   if (book.ageMin != null) chips.push('<span class="chip">起读 ' + esc(startAgeLabel(book)) + '</span>');
-  const db = doubanShow(book);
-  if (db) chips.push('<span class="chip chip-douban">豆瓣 ' + db.score.toFixed(1) + '</span>');
-
-  const sub = [];
-  if ((book.tags || []).length) {
-    sub.push('<div class="card-tags">' + book.tags.slice(0, 2).map(function (t) {
-      return '<span class="tag">' + esc(t) + '</span>';
-    }).join('') + '</div>');
-  }
 
   // 系列名与书名重复（如"猜猜我有多爱你"整本即系列名）时不再贴标签，避免复读
   const showSeries = book.series && !state.seriesView &&
@@ -718,7 +704,6 @@ function bookCardHTML(book, score) {
     '<div class="card-body">' +
       '<div class="card-title" title="' + esc(book.title) + '">' + esc(shown) + '</div>' +
       '<div class="card-author">' + esc(creatorShort(book) || '佚名') + '</div>' +
-      sub.join('') +
       '<div class="meta">' + chips.join('') + '</div>' +
     '</div></article>';
 }
