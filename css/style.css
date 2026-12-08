@@ -65,8 +65,17 @@ body[data-hall="children"] {
 .btn.ghost { background: #f2f0eb; color: #605b54; }
 .btn.ghost:hover { background: #eae7e0; }
 .btn.danger { background: #b5625d; color: #fff; }
+.lbl-mini { display: none; }
 
-.toolbar { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; margin: 23px 0 22px; }
+/* 搜索筛选栏：滚动时钉在顶部，PC 与手机一致 */
+.toolbar {
+  display: flex; align-items: center; gap: 11px; flex-wrap: wrap;
+  position: sticky; top: 0; z-index: 30;
+  background: var(--bg);
+  padding: 10px 0 12px; margin: 16px 0 16px;
+  transition: box-shadow .18s ease;
+}
+.toolbar.stuck { box-shadow: 0 12px 16px -14px rgba(60, 50, 40, .45); }
 .search-wrap {
   display: flex; align-items: center; gap: 9px; flex: 1 1 240px; min-width: 200px;
   background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
@@ -407,33 +416,111 @@ body.drawer-on { overflow: hidden; }
   .card-actions { opacity: 1; }
 }
 
-@media (max-width: 640px) {
-  .app { padding: 22px 16px 56px; }
-  .brand { font-size: 18px; gap: 7px; }
-  .toolbar { gap: 9px; margin: 18px 0; }
-  .search-wrap { flex: 1 1 100%; }
-  .tb-select { flex: 1 1 0; width: auto; min-width: 0; }
-  .count { width: 100%; margin: 2px 0 0; }
-  .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 13px; }
-  .cover-fallback { padding: 30px 10px 28px; }
-  .card-body { padding: 11px 11px 13px; }
-  .modal { padding: 22px 18px; }
-  .form-grid { grid-template-columns: 1fr; gap: 13px; }
-  .drawer-scroll { padding: 18px 18px 26px; }
-  .d-cover { width: 118px; }
-  .d-title { font-size: 19px; }
-  .d-hero { gap: 14px; }
-  .topbar-actions .btn { padding: 9px 12px; font-size: 12px; }
-  .lookup-results { max-height: 58vh; }
+/* ---------- 响应式：≥1025 PC / 769–1024 平板 / ≤768 手机 ---------- */
+
+@media (min-width: 1025px) {
+  .grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px; }
 }
 
-@media (max-width: 460px) {
-  .topbar { gap: 10px; }
-  .topbar-actions { gap: 6px; }
-  .brand { font-size: 17px; gap: 6px; }
-  .hall-tag { padding: 2px 6px; }
-  .kid-chip { padding: 2px 8px 2px 6px; }
-  .btn.icon-only { width: 34px; height: 34px; }
+@media (max-width: 1024px) {
+  .app { padding: 28px 24px 64px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(164px, 1fr)); gap: 17px; }
+  .topbar-actions .btn { padding: 10px 14px; }
+}
+
+@media (max-width: 768px) {
+  html { -webkit-text-size-adjust: 100%; }
+  .app { padding: 20px 16px calc(48px + env(safe-area-inset-bottom)); }
+  .brand { font-size: 18px; gap: 7px; }
+
+  /* 顶栏：品牌一行、操作一行，按钮换短词 */
+  .topbar { gap: 12px; }
+  .topbar-actions {
+    width: 100%; display: grid; grid-template-columns: 1fr 1fr 1fr 40px;
+    gap: 8px; align-items: center;
+  }
+  .topbar-actions > * { min-width: 0; }
+  .topbar-actions .btn { width: 100%; padding: 10px 4px; font-size: 12.5px; }
+  .topbar-actions .menu-wrap { display: block; }
+  .topbar-actions .menu-wrap .btn { width: 100%; }
+  .topbar-actions .btn.icon-only { width: 40px; height: 40px; padding: 0; }
+  .lbl-full { display: none; }
+  .lbl-mini { display: inline; }
+
+  /* 搜索筛选：吸顶、两列等宽，不裁切 */
+  .toolbar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px 0 10px; margin: 14px 0 12px; }
+  .search-wrap { grid-column: 1 / -1; flex: none; border-radius: 12px; }
+  .search-wrap input { font-size: 16px; padding: 12px 0; }
+  .tb-select { width: 100%; max-width: none; height: 38px; padding-top: 0; padding-bottom: 0; font-size: 16px; border-radius: 12px; }
+  .count { grid-column: 1 / -1; margin: 0; text-align: right; font-size: 12px; }
+
+  /* 卡片：固定 2 列，书名两行 */
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .card { border-radius: 12px; }
+  .cover-fallback { padding: 28px 10px 26px; font-size: 14px; }
+  .card-body { padding: 10px 11px 12px; }
+  .card-title { font-size: 13.5px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card-author { font-size: 11.5px; }
+  .meta { gap: 5px; margin-top: 8px; }
+  .chip { font-size: 10.5px; padding: 2px 7px; }
+  .card-actions .icon-btn { width: 34px; height: 34px; }
+  .score-badge { font-size: 11.5px; padding: 2px 6px; }
+
+  /* 输入统一 16px，避免 iOS 点输入框整页放大 */
+  .field input, .field select, .field textarea,
+  .lookup-bar input, .fix-bar input { font-size: 16px; }
+
+  /* 弹窗：从底部升起 */
+  .overlay { align-items: flex-end; padding: 0; }
+  .modal {
+    width: 100%; max-height: 88dvh; border-radius: 18px 18px 0 0;
+    padding: 22px 18px calc(20px + env(safe-area-inset-bottom));
+  }
+  .form-grid { grid-template-columns: 1fr; gap: 13px; }
+  .lookup-results { max-height: 50dvh; }
+
+  /* 详情：底部面板 */
+  .drawer {
+    top: auto; left: 0; right: 0; bottom: 0; width: 100%;
+    height: 92vh; height: 92dvh;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 -18px 56px rgba(30,25,20,.20);
+    transform: translateY(100%);
+    transition: transform .32s cubic-bezier(.32,.72,0,1);
+  }
+  .drawer.open { transform: translateY(0); }
+  #paneView .drawer-bar { position: relative; padding: 20px 14px 10px; }
+  #paneView .drawer-bar::before {
+    content: ''; position: absolute; top: 8px; left: 50%; transform: translateX(-50%);
+    width: 40px; height: 4px; border-radius: 999px; background: #ded9d1;
+  }
+  .drawer-bar.center { padding: 10px 12px; }
+  .drawer-scroll { padding: 16px 16px 22px; }
+  .drawer-foot { padding: 10px 16px; padding-bottom: max(10px, env(safe-area-inset-bottom)); }
+  .d-hero { gap: 14px; }
+  .d-cover { width: 112px; }
+  .d-title { font-size: 19px; }
+  .d-score { flex-wrap: wrap; gap: 10px 14px; padding: 13px 14px; }
+  .d-score-main { flex: none; }
+  .d-score-num { font-size: 26px; }
+  .d-score-parts {
+    width: 100%; margin-left: 0; display: grid;
+    grid-template-columns: repeat(3, 1fr); gap: 8px;
+  }
+  .d-score-part { text-align: left; }
+  .d-score-part b { white-space: nowrap; }
+  .d-score-part span { white-space: nowrap; }
+  .d-series-item, .d-series-item .mini-cover { width: 64px; }
+  .toast { bottom: calc(30px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 400px) {
+  .brand { font-size: 17px; }
+  .grid { gap: 10px; }
+  .card-title { font-size: 13px; }
+  .topbar-actions .btn { font-size: 12px; gap: 5px; }
+  .d-cover { width: 104px; }
+  .count { display: none; }
 }
 
 /* ---------- 推荐阅读值 ---------- */

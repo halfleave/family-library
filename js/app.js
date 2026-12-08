@@ -753,6 +753,50 @@ function closeDrawer() {
   showPane('view');
 }
 
+/* ---------- 手机端：底部面板下拉关闭 + 搜索栏吸顶投影 ---------- */
+
+(function initMobileBehavior() {
+  var drawer = $('drawer');
+  var bar = drawer ? drawer.querySelector('#paneView .drawer-bar') : null;
+  var isSheet = function () { return window.matchMedia('(max-width: 768px)').matches; };
+
+  if (bar) {
+    var startY = 0, delta = 0, dragging = false;
+
+    bar.addEventListener('touchstart', function (e) {
+      if (!isSheet() || !state.drawerOpen) return;
+      dragging = true; startY = e.touches[0].clientY; delta = 0;
+      drawer.style.transition = 'none';
+    }, { passive: true });
+
+    bar.addEventListener('touchmove', function (e) {
+      if (!dragging) return;
+      delta = Math.max(0, e.touches[0].clientY - startY);
+      drawer.style.transform = 'translateY(' + delta + 'px)';
+    }, { passive: true });
+
+    var endDrag = function () {
+      if (!dragging) return;
+      dragging = false;
+      drawer.style.transition = '';
+      drawer.style.transform = '';
+      if (delta > 90) closeDrawer();
+      delta = 0;
+    };
+    bar.addEventListener('touchend', endDrag);
+    bar.addEventListener('touchcancel', endDrag);
+  }
+
+  var toolbar = document.querySelector('.toolbar');
+  if (toolbar) {
+    var onScroll = function () {
+      toolbar.classList.toggle('stuck', toolbar.getBoundingClientRect().top <= 0);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+})();
+
 function showPane(name) {
   $('paneView').hidden = name !== 'view';
   $('paneForm').hidden = name !== 'form';
