@@ -192,6 +192,21 @@ select {
 }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
 .field input::placeholder, .field textarea::placeholder { color: #b4aea6; }
+
+/* VIP：输入指令解锁编辑权限 */
+.vip-block { margin: 2px 0 18px; padding: 13px 14px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fbfaf8; }
+.vip-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.vip-title { font-size: 12.5px; font-weight: 700; letter-spacing: 1.2px; color: var(--text); }
+.vip-state { font-size: 11.5px; color: var(--muted); }
+.vip-state.on { color: var(--accent); }
+.vip-row { display: flex; gap: 8px; }
+.vip-row input {
+  flex: 1; min-width: 0; border: 1px solid var(--line); border-radius: 9px; padding: 9px 12px;
+  font-size: 13px; color: var(--text); font-family: inherit; outline: 0; background: #fff;
+}
+.vip-row input:focus { border-color: var(--accent); }
+.vip-row input:disabled { background: #f2f0ec; color: var(--muted); }
+.vip-row .btn { flex: 0 0 auto; padding: 9px 16px; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 24px; }
 
 /* ---------- 右侧详情抽屉 ---------- */

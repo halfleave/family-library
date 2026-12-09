@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>家庭书房</title>
-  <link rel="stylesheet" href="css/style.css?v=202612081803">
+  <link rel="stylesheet" href="css/style.css?v=202612090844">
 </head>
 <body data-hall="children">
   <div class="app">
@@ -278,6 +278,16 @@
         <label for="skBirthday">孩子生日</label>
         <input id="skBirthday" type="date">
       </div>
+      <div class="vip-block">
+        <div class="vip-head">
+          <span class="vip-title">VIP</span>
+          <span class="vip-state" id="vipState">未激活</span>
+        </div>
+        <div class="vip-row">
+          <input id="skVip" type="password" autocomplete="off" spellcheck="false" placeholder="输入指令">
+          <button type="button" class="btn primary" id="vipActivate">激活</button>
+        </div>
+      </div>
       <div class="field">
         <label for="skGoogle">Google Books API key</label>
         <input id="skGoogle" autocomplete="off" spellcheck="false">
@@ -320,6 +330,6 @@
   </div>
 
   <div class="toast" id="toast" hidden></div>
-  <script src="js/app.js?v=202612081803"></script>
+  <script src="js/app.js?v=202612090844"></script>
 </body>
 </html>

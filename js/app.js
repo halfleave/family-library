@@ -4,7 +4,7 @@ const HALL = 'children';
 const state = {
   books: [], childAge: null, childBirthday: '', pendingDelete: null, lookup: [], readOnly: false,
   viewIds: [], detailIndex: -1, seriesView: null, savedScroll: 0,
-  drawerOpen: false, editingId: '', fixTarget: null, fixItems: [], detailBook: null
+  drawerOpen: false, editingId: '', fixTarget: null, fixItems: [], detailBook: null, vip: false
 };
 const $ = function (id) { return document.getElementById(id); };
 
@@ -154,6 +154,39 @@ function writeLocalSettings(patch) {
   try {
     localStorage.setItem(LOCAL_SETTINGS_KEY, JSON.stringify(Object.assign(readLocalSettings(), patch)));
   } catch (e) {}
+}
+
+/* ---------- VIP：指令换取增删改权限 ----------
+ * 书架数据放在 GitHub 仓库里，写操作经由 Cloudflare Worker 提交到仓库。
+ * 指令只存在本机浏览器（localStorage），不上传；输对一次即长期生效。
+ */
+const VIP_API = 'https://api.book.halfleave.asia';
+const VIP_KEY = 'family-library-vip';
+
+function vipCmd() {
+  try { return localStorage.getItem(VIP_KEY) || ''; } catch (e) { return ''; }
+}
+
+function setVipCmd(cmd) {
+  try {
+    if (cmd) localStorage.setItem(VIP_KEY, cmd);
+    else localStorage.removeItem(VIP_KEY);
+  } catch (e) {}
+}
+
+async function vipRequest(path, options) {
+  const opts = Object.assign({}, options);
+  const headers = Object.assign({}, opts.headers || {});
+  headers['X-VIP'] = vipCmd();
+  opts.headers = headers;
+  return request(VIP_API + path, opts);
+}
+
+/* 有 VIP 指令时写操作走 Worker，本地开发环境走自带的 server.js */
+function canEdit() { return state.vip || !state.readOnly; }
+
+function writeApi(path, options) {
+  return state.vip ? vipRequest(path, options) : request('/api' + path, options);
 }
 
 async function loadSettings() {
@@ -339,20 +372,93 @@ function scoreTone(v) {
   return 'low';
 }
 
-/* 静态托管上没有 /api，退回读取打包好的 JSON，并切到只读 */
-function applyReadOnlyUI() {
+/* 权限界面：有 VIP 或跑在本地 server.js 上才显示增删改入口 */
+function applyModeUI() {
+  const editable = canEdit();
   ['addBtn', 'dEdit', 'dDelete', 'dFix'].forEach(function (id) {
     const el = $(id);
-    if (el) el.hidden = true;
+    if (el) el.hidden = !editable;
   });
   ['skGoogle', 'skShowapi'].forEach(function (id) {
     const input = $(id);
     const field = input && input.closest('.field');
-    if (field) field.hidden = true;
+    if (field) field.hidden = state.readOnly;
   });
+  renderVipState();
+}
+
+function renderVipState() {
+  const stateEl = $('vipState');
+  const input = $('skVip');
+  const btn = $('vipActivate');
+  if (!stateEl || !input || !btn) return;
+  const on = !!vipCmd();
+  stateEl.textContent = on ? '已激活' : '未激活';
+  stateEl.classList.toggle('on', on);
+  input.disabled = on;
+  input.placeholder = on ? '本机已激活' : '输入指令';
+  input.value = '';
+  btn.hidden = on;
+}
+
+async function activateVip() {
+  const input = $('skVip');
+  const btn = $('vipActivate');
+  const cmd = input.value.trim();
+  if (!cmd) { toast('请输入指令'); input.focus(); return; }
+  btn.disabled = true;
+  btn.textContent = '验证中';
+  try {
+    await request(VIP_API + '/vip', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ cmd: cmd })
+    });
+    setVipCmd(cmd);
+    state.vip = true;
+    applyModeUI();
+    toast('VIP 已激活');
+    loadBooks();
+  } catch (e) {
+    input.value = '';
+    toast(/Failed to fetch|NetworkError/i.test(e.message) ? '连不上服务，请稍后再试' : '指令不对');
+    input.focus();
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '激活';
+  }
+}
+
+async function initVip() {
+  if (!vipCmd()) return;
+  state.vip = true;
+  try {
+    await request(VIP_API + '/vip', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ cmd: vipCmd() })
+    });
+  } catch (e) {
+    /* 指令被改过才清掉；单纯连不上网络时保留，等下次有网再用 */
+    if (/指令/.test(e.message)) {
+      setVipCmd('');
+      state.vip = false;
+    }
+  }
+  applyModeUI();
 }
 
 async function loadBooks() {
+  if (state.vip) {
+    try {
+      const data = await vipRequest('/books?hall=' + HALL);
+      state.books = Array.isArray(data) ? data : (data.books || []);
+      render();
+      return;
+    } catch (e) {
+      /* Worker 不通时退回静态文件，仍可只读浏览 */
+    }
+  }
   try {
     state.books = await request('/api/books?hall=' + HALL);
   } catch (e) {
@@ -365,7 +471,7 @@ async function loadBooks() {
       return;
     }
     state.readOnly = true;
-    applyReadOnlyUI();
+    applyModeUI();
   }
   render();
 }
@@ -1122,8 +1228,8 @@ $('bookForm').addEventListener('submit', async function (e) {
   const prev = id ? findBook(id) : null;
   if (prev && prev.addedAt) book.addedAt = prev.addedAt;
   try {
-    const url = '/api/books?hall=' + HALL + (id ? '&id=' + encodeURIComponent(id) : '');
-    await request(url, {
+    const url = '/books?hall=' + HALL + (id ? '&id=' + encodeURIComponent(id) : '');
+    await writeApi(url, {
       method: id ? 'PUT' : 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(book)
@@ -1175,7 +1281,7 @@ $('dSeriesList').addEventListener('click', function (e) {
 
 $('confirmDelete').addEventListener('click', async function () {
   try {
-    await request('/api/books?hall=' + HALL + '&id=' + encodeURIComponent(state.pendingDelete), { method: 'DELETE' });
+    await writeApi('/books?hall=' + HALL + '&id=' + encodeURIComponent(state.pendingDelete), { method: 'DELETE' });
     closeOverlay('confirmOverlay');
     state.pendingDelete = null;
     closeDrawer();
@@ -1219,6 +1325,7 @@ async function openSettings() {
   $('skGoogle').placeholder = '粘贴 API key';
   $('skShowapi').value = '';
   $('skShowapi').placeholder = '粘贴 appKey';
+  renderVipState();
   openOverlay('settingsOverlay');
   if (state.readOnly) { $('skBirthday').focus(); return; }
   $('skGoogle').focus();
@@ -1282,6 +1389,10 @@ async function saveKeys() {
 
 $('settingsBtn').addEventListener('click', openSettings);
 $('saveKeys').addEventListener('click', saveKeys);
+$('vipActivate').addEventListener('click', activateVip);
+$('skVip').addEventListener('keydown', function (e) {
+  if (e.key === 'Enter') { e.preventDefault(); activateVip(); }
+});
 
 /* ---------- 搜索添加 ---------- */
 
@@ -1375,7 +1486,7 @@ async function addFromLookup(index, btn) {
     tags: []
   };
   try {
-    await request('/api/books?hall=' + HALL, {
+    await writeApi('/books?hall=' + HALL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(book)
@@ -1618,7 +1729,7 @@ async function applyFix(index, btn, mode) {
   btn.textContent = mode === 'override' ? '覆盖中' : '补充中';
   const merged = Object.assign({}, book, patch);
   try {
-    await request('/api/books?hall=' + HALL + '&id=' + encodeURIComponent(book.id), {
+    await writeApi('/books?hall=' + HALL + '&id=' + encodeURIComponent(book.id), {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(merged)
@@ -1656,7 +1767,7 @@ $('fixResults').addEventListener('click', function (e) {
 const initialSeries = new URLSearchParams(location.search).get('series');
 if (initialSeries) state.seriesView = initialSeries;
 
-loadSettings().then(loadBooks).then(function () {
+initVip().then(loadSettings).then(loadBooks).then(function () {
   const bookId = new URLSearchParams(location.search).get('book');
   if (!bookId) return;
   const book = findBook(bookId);
