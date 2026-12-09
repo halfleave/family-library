@@ -610,6 +610,7 @@ function exportMD() {
 }
 
 function render() {
+  refreshSeriesCounts();
   const categories = [];
   state.books.forEach(function (book) {
     if (book.category && categories.indexOf(book.category) < 0) categories.push(book.category);
@@ -771,9 +772,11 @@ function seriesCardHTML(name, books, score) {
   const chips = [];
   if (cats.length === 1) chips.push('<span class="chip">' + esc(cats[0]) + '</span>');
   if (first.ageMin != null) chips.push('<span class="chip">起读 ' + esc(startAgeLabel(first)) + '</span>');
+  // 数字统一表示「这套书在书架里共几本」，与单本卡的标签口径一致
+  const total = seriesCount(name) || books.length;
   return '<article class="card series-card" data-series="' + esc(name) + '">' +
     '<div class="cover">' + coverInner + scoreBadge(score) +
-      '<span class="series-tag" title="' + esc(name) + ' · ' + books.length + ' 本">系列</span>' +
+      '<span class="series-tag" title="' + esc(name) + ' · ' + total + ' 本">系列(' + total + ')</span>' +
     '</div>' +
     '<div class="card-body">' +
       '<div class="card-title" title="' + esc(name) + '">' + esc(name) + '</div>' +
@@ -783,6 +786,17 @@ function seriesCardHTML(name, books, score) {
       '<div class="meta">' + chips.join('') + '</div>' +
     '</div></article>';
 }
+
+/* 每个系列在书架里有几本，用于「系列(N)」标签 */
+let seriesCountMap = {};
+function refreshSeriesCounts() {
+  seriesCountMap = {};
+  state.books.forEach(function (b) {
+    if (!b.series) return;
+    seriesCountMap[b.series] = (seriesCountMap[b.series] || 0) + 1;
+  });
+}
+function seriesCount(name) { return seriesCountMap[name] || 0; }
 
 function bookCardHTML(book, score) {
   const chips = [];
@@ -797,8 +811,9 @@ function bookCardHTML(book, score) {
     book.series !== book.title &&
     String(book.title).indexOf(book.series + '·') !== 0;
 
+  const sCount = seriesCount(book.series);
   const seriesTag = showSeries
-    ? '<span class="series-tag" title="' + esc(book.series) + '">系列</span>'
+    ? '<span class="series-tag" title="' + esc(book.series) + '">系列' + (sCount > 1 ? '(' + sCount + ')' : '') + '</span>'
     : '';
 
   const shown = state.seriesView && String(book.title).indexOf(state.seriesView + '·') === 0
